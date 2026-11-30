@@ -1,9 +1,6 @@
 ---
 title: "Reproduction in Organisms"
 weight: 1
-tags:
-    - mid-term-1
-    - quarterly
 categories:
   - biology
   - zoology

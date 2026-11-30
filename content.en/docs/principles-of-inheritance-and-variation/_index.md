@@ -1,8 +1,6 @@
 ---
 title: "Principles of Inheritance and Variation"
 weight: 4
-tags:
-    - quarterly
 categories:
   - biology
   - zoology

@@ -1,8 +1,6 @@
 ---
 title: "Applications of Biotechnology"
 weight: 10
-tags:
-    - mid-term-2
 categories:
   - biology
   - zoology

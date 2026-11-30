@@ -1,8 +1,6 @@
 ---
 title: "மனித நலனில் நுண்ணுயிரிகள்"
 weight: 9
-tags:
-    - mid-term-2
 categories:
   - biology
   - zoology

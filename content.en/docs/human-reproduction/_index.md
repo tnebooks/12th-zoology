@@ -1,9 +1,6 @@
 ---
 title: "Human Reproduction"
 weight: 2
-tags:
-    - mid-term-1
-    - quarterly
 categories:
   - biology
   - zoology

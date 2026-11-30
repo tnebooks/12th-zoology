@@ -1,8 +1,6 @@
 ---
 title: "Organisms and Populations"
 weight: 11
-tags:
-    - mid-term-2
 categories:
   - biology
   - zoology

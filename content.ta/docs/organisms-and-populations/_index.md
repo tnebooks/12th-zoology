@@ -1,8 +1,6 @@
 ---
 title: "உயிரினங்கள் மற்றும் இனக்கூட்டம்"
 weight: 11
-tags:
-    - mid-term-2
 categories:
   - biology
   - zoology

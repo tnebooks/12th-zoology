@@ -1,8 +1,6 @@
 ---
 title: "பரிணாமம்"
 weight: 6
-tags:
-    - quarterly
 categories:
   - biology
   - zoology
