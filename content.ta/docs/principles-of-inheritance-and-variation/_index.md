@@ -1,6 +1,8 @@
 ---
 title: "மரபுக் கடத்தல் கொள்கைகள் மற்றும் மாறுபாடுகள்"
 weight: 4
+tags:
+    - quarterly
 categories:
   - biology
   - zoology
