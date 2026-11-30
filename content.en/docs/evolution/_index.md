@@ -1,6 +1,8 @@
 ---
 title: "Evolution"
 weight: 6
+tags:
+    - quarterly
 categories:
   - biology
   - zoology

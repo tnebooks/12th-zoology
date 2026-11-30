@@ -1,6 +1,8 @@
 ---
 title: "உயிரி தொழில் நுட்பவியலின் பயன்பாடுகள்"
 weight: 10
+tags:
+    - mid-term-2
 categories:
   - biology
   - zoology

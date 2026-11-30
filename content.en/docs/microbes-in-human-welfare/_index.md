@@ -1,6 +1,8 @@
 ---
 title: "Microbes in Human Welfare"
 weight: 9
+tags:
+    - mid-term-2
 categories:
   - biology
   - zoology

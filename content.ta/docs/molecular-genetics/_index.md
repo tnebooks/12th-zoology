@@ -1,6 +1,8 @@
 ---
 title: "மூலக்கூறு மரபியல்"
 weight: 5
+tags:
+    - quarterly
 categories:
   - biology
   - zoology

@@ -1,6 +1,8 @@
 ---
 title: "Human Health and Diseases"
 weight: 7
+tags:
+    - quarterly
 categories:
   - biology
   - zoology

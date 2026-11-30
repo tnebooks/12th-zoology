@@ -1,6 +1,9 @@
 ---
 title: "Reproductive Health"
 weight: 3
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - biology
   - zoology
