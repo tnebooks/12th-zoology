@@ -1,6 +1,9 @@
 ---
 title: "உயிரிகளின் இனப்பெருக்கம்"
 weight: 1
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - biology
   - zoology

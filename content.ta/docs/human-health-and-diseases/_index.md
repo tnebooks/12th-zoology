@@ -1,6 +1,8 @@
 ---
 title: "மனித நலம் மற்றும் நோய்கள்"
 weight: 7
+tags:
+    - quarterly
 categories:
   - biology
   - zoology

@@ -1,6 +1,9 @@
 ---
 title: "மனித இனப்பெருக்கம்"
 weight: 2
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - biology
   - zoology

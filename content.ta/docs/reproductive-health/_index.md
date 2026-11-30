@@ -1,6 +1,9 @@
 ---
 title: "இனப்பெருக்க நலன்"
 weight: 3
+tags:
+    - mid-term-1
+    - quarterly
 categories:
   - biology
   - zoology

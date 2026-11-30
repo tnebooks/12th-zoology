@@ -1,6 +1,8 @@
 ---
 title: "Molecular Genetics"
 weight: 5
+tags:
+    - quarterly
 categories:
   - biology
   - zoology
