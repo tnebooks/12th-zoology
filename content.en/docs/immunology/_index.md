@@ -4,7 +4,7 @@ weight: 8
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 8 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Explains innate and acquired immunity, lymphoid organs, antigens, antibodies and their interactions, vaccines and immunization, hypersensitivity, immunodeficiency, autoimmune diseases, and tumour immunology."
 ---
 
 # Chapter 8: Immunology

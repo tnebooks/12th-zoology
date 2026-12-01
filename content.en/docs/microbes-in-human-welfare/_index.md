@@ -6,7 +6,7 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 9 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Highlights beneficial roles of microbes in household foods, industrial antibiotics, beverages and bioactive molecules, sewage treatment, microbial fuel cells, biogas production, and bioremediation."
 ---
 
 # Chapter 9: Microbes in Human Welfare

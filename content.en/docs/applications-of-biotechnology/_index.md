@@ -6,7 +6,7 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 10 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Covers biotechnology in medicine (recombinant insulin, vaccines, gene and stem cell therapy), molecular diagnostics (PCR, ELISA), transgenic animals, cloning, GMO risks, biosafety, and ethical regulations."
 ---
 
 # Chapter 10: Applications of Biotechnology

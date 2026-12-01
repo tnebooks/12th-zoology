@@ -7,7 +7,7 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 3 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Examines reproductive health strategies, contraception and population control, statutory bans on amniocentesis, MTP, sexually transmitted infections, infertility, and assisted reproductive technologies (ART)."
 ---
 
 # Chapter 3: Reproductive Health

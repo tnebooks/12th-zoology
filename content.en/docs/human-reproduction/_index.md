@@ -7,7 +7,7 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 2 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Covers human male and female reproductive anatomy, spermatogenesis and oogenesis, the menstrual cycle and hygiene, fertilization, embryonic development, pregnancy, parturition, and lactation."
 ---
 
 # Chapter 2: Human Reproduction

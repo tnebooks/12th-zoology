@@ -4,7 +4,7 @@ weight: 13
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 13 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Addresses air, water, and noise pollution, agrochemicals, biomagnification, eutrophication, organic farming, solid and plastic waste management (4R), and EcoSan ecological sanitation."
 ---
 
 # Chapter 13: Environmental Issues

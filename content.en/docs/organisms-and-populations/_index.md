@@ -6,7 +6,7 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 11 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Examines organisms and abiotic environmental factors, habitats and biomes, physiological and behavioural adaptations, population attributes and growth models, regulation, and ecological population interactions."
 ---
 
 # Chapter 11: Organisms and Populations
