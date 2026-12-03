@@ -4,7 +4,13 @@ weight: 13
 categories:
   - biology
   - zoology
-summary: "தமிழ்நாடு பன்னிரண்டாம் வகுப்பு விலங்கியல் பாடம் 13."
+summary: "காற்று, நீர் மற்றும் ஒலி மாசுபாடு, வேளாண் வேதிப்பொருட்கள், உயிரிய உருப்பெருக்கம், மிகை உணவூட்டம், இயற்கை வேளாண்மை, திடக்கழிவு மேலாண்மை (4R) மற்றும் சூழல் சுகாதாரக் கழிவறைகளை (EcoSan) விளக்குகிறது."
+references:
+  videos:
+    - youtube: MrAEcdV2IcA
+    - youtube: 2tCnjSzl868
+    - youtube: aHJPBG3NiPQ
+    - youtube: NsHPMnr7Zpg
 ---
 
 # பாடம் 13: சுற்றுச்சூழல் இடர்பாடுகள்

@@ -6,7 +6,13 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 7 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Details common bacterial, viral, fungal, protozoan, and helminthic human diseases, personal and public hygiene, adolescent drug and alcohol abuse, mental health, and lifestyle disorders."
+references:
+  videos:
+    - youtube: LtnfXK19N7s
+    - youtube: i-a5TOnMyoc
+    - youtube: gPSdw2_syzQ
+    - youtube: 8FqlTslU22s
 ---
 
 # Chapter 7: Human Health and Diseases

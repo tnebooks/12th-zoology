@@ -7,7 +7,13 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 1 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
+references:
+  videos:
+    - youtube: GfQ52_SVf5s
+    - youtube: 2S9RlFtdqao
+    - youtube: J1GMsLL0kiA
+    - youtube: 6zEo0MmEevI
 ---
 
 # Chapter 1: Reproduction in Organisms
