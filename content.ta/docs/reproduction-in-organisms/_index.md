@@ -8,6 +8,12 @@ categories:
   - biology
   - zoology
 summary: "உயிரிகளின் பாலிலி இனப்பெருக்க முறைகள் (பிளவுறுதல், அரும்புதல், துண்டாதல், இழப்பு மீட்டல்) மற்றும் பாலினப்பெருக்கம், வாழ்க்கைச் சுழற்சி நிலைகள், கன்னி இனப்பெருக்கம் ஆகியவற்றை விளக்குகிறது."
+references:
+  videos:
+    - youtube: GfQ52_SVf5s
+    - youtube: 2S9RlFtdqao
+    - youtube: J1GMsLL0kiA
+    - youtube: 6zEo0MmEevI
 ---
 
 # பாடம் 1: உயிரிகளின் இனப்பெருக்கம்

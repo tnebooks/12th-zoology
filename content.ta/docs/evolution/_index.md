@@ -7,6 +7,12 @@ categories:
   - biology
   - zoology
 summary: "உயிரினத் தோற்றம், புவியியற் கால அட்டவணை, பரிணாமச் சான்றுகள் மற்றும் கோட்பாடுகள், ஹார்டி-வீன்பெர்க் கொள்கை, மனிதப் பரிணாமம், தனிமைப்படுத்துதல், சிற்றினமாக்கம் மற்றும் இன அழிவு ஆகியவற்றை விவரிக்கிறது."
+references:
+  videos:
+    - youtube: rMuj2MGeIAc
+    - youtube: qcFMJdiB0w8
+    - youtube: p4X-aJuM_YI
+    - youtube: udZUaNKXbJA
 ---
 
 # பாடம் 6: பரிணாமம்

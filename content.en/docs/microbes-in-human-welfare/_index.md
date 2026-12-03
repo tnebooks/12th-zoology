@@ -7,6 +7,12 @@ categories:
   - biology
   - zoology
 summary: "Highlights beneficial roles of microbes in household foods, industrial antibiotics, beverages and bioactive molecules, sewage treatment, microbial fuel cells, biogas production, and bioremediation."
+references:
+  videos:
+    - youtube: rA0O3DhTGQs
+    - youtube: 5mhfvNpLgmo
+    - youtube: 47WKmts1X5o
+    - youtube: YbdkbCU20_M
 ---
 
 # Chapter 9: Microbes in Human Welfare

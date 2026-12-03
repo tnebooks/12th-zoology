@@ -7,6 +7,12 @@ categories:
   - biology
   - zoology
 summary: "Traces the origin of life, geological time scale, evidences and theories of evolution, natural selection, Hardy-Weinberg equilibrium, human evolution, reproductive isolation, speciation, and extinction."
+references:
+  videos:
+    - youtube: rMuj2MGeIAc
+    - youtube: qcFMJdiB0w8
+    - youtube: p4X-aJuM_YI
+    - youtube: udZUaNKXbJA
 ---
 
 # Chapter 6: Evolution

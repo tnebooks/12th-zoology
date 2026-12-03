@@ -8,6 +8,12 @@ categories:
   - biology
   - zoology
 summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
+references:
+  videos:
+    - youtube: GfQ52_SVf5s
+    - youtube: 2S9RlFtdqao
+    - youtube: J1GMsLL0kiA
+    - youtube: 6zEo0MmEevI
 ---
 
 # Chapter 1: Reproduction in Organisms

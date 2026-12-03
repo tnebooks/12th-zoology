@@ -7,6 +7,12 @@ categories:
   - biology
   - zoology
 summary: "Covers biotechnology in medicine (recombinant insulin, vaccines, gene and stem cell therapy), molecular diagnostics (PCR, ELISA), transgenic animals, cloning, GMO risks, biosafety, and ethical regulations."
+references:
+  videos:
+    - youtube: 5ffl-0OYVQU
+    - youtube: nEevNMyMg3Y
+    - youtube: a5jmdh9AnS4
+    - youtube: Qo9gcZ0r8k8
 ---
 
 # Chapter 10: Applications of Biotechnology

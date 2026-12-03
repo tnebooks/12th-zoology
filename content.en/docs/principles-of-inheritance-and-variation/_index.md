@@ -7,6 +7,12 @@ categories:
   - biology
   - zoology
 summary: "Covers multiple alleles and ABO/Rh blood group genetics, sex determination and sex-linked inheritance, karyotyping, pedigree analysis, Mendelian and chromosomal disorders, extra-chromosomal inheritance, and eugenics."
+references:
+  videos:
+    - youtube: s007ymxEXwY
+    - youtube: uBzz9s0_ixc
+    - youtube: FGFcjf_UyFs
+    - youtube: tnqO-mqfg8w
 ---
 
 # Chapter 4: Principles of Inheritance and Variation

@@ -8,6 +8,12 @@ categories:
   - biology
   - zoology
 summary: "Covers human male and female reproductive anatomy, spermatogenesis and oogenesis, the menstrual cycle and hygiene, fertilization, embryonic development, pregnancy, parturition, and lactation."
+references:
+  videos:
+    - youtube: 6k8jBdRIrTc
+    - youtube: Xh8yOLCuvgA
+    - youtube: 4RE53hG0v_c
+    - youtube: kwYkT6gBYWw
 ---
 
 # Chapter 2: Human Reproduction

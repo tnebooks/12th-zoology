@@ -5,6 +5,12 @@ categories:
   - biology
   - zoology
 summary: "Explains innate and acquired immunity, lymphoid organs, antigens, antibodies and their interactions, vaccines and immunization, hypersensitivity, immunodeficiency, autoimmune diseases, and tumour immunology."
+references:
+  videos:
+    - youtube: FH2A95ooEVQ
+    - youtube: 93hRH72nH90
+    - youtube: pwKPa7W8Rso
+    - youtube: Sd-yYgNrU3o
 ---
 
 # Chapter 8: Immunology

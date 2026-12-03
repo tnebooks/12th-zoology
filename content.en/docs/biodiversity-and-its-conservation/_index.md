@@ -5,6 +5,12 @@ categories:
   - biology
   - zoology
 summary: "Covers biodiversity levels and patterns, India's biogeographical regions, threats and causes of biodiversity loss, IUCN Red List categories, in-situ and ex-situ conservation, habitat restoration, and the Biodiversity Act."
+references:
+  videos:
+    - youtube: iUG4uCWvAVI
+    - youtube: 0-PE3ve3w2w
+    - youtube: vCkDxD0DV0Q
+    - youtube: Aa1dGBKgGVc
 ---
 
 # Chapter 12: Biodiversity and its Conservation

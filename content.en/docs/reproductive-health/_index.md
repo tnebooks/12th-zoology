@@ -8,6 +8,12 @@ categories:
   - biology
   - zoology
 summary: "Examines reproductive health strategies, contraception and population control, statutory bans on amniocentesis, MTP, sexually transmitted infections, infertility, and assisted reproductive technologies (ART)."
+references:
+  videos:
+    - youtube: itXwmj9xW_Y
+    - youtube: MAY1v_sRTIk
+    - youtube: x357u5zfs1E
+    - youtube: 3W8KgXRJKak
 ---
 
 # Chapter 3: Reproductive Health

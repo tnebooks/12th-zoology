@@ -8,6 +8,12 @@ categories:
   - biology
   - zoology
 summary: "ஆண் மற்றும் பெண் இனப்பெருக்க மண்டலங்கள், இனச்செல் உருவாக்கம், மாதவிடாய் சுழற்சி மற்றும் சுகாதாரம், கருவுறுதல், கரு வளர்ச்சி, கர்ப்ப பராமரிப்பு, மகப்பேறு மற்றும் பாலூட்டுதல் ஆகியவற்றை விவரிக்கிறது."
+references:
+  videos:
+    - youtube: 6k8jBdRIrTc
+    - youtube: Xh8yOLCuvgA
+    - youtube: 4RE53hG0v_c
+    - youtube: kwYkT6gBYWw
 ---
 
 # பாடம் 2: மனித இனப்பெருக்கம்
