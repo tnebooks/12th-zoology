@@ -4,8 +4,7 @@ weight: 10
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - applications-of-biotechnology
 summary: "Covers biotechnology in medicine (recombinant insulin, vaccines, gene and stem cell therapy), molecular diagnostics (PCR, ELISA), transgenic animals, cloning, GMO risks, biosafety, and ethical regulations."
 references:
   videos:

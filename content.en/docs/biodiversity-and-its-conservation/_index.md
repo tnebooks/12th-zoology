@@ -2,8 +2,7 @@
 title: "Biodiversity and its Conservation"
 weight: 12
 categories:
-  - biology
-  - zoology
+  - biodiversity-and-its-conservation
 summary: "Covers biodiversity levels and patterns, India's biogeographical regions, threats and causes of biodiversity loss, IUCN Red List categories, in-situ and ex-situ conservation, habitat restoration, and the Biodiversity Act."
 references:
   videos:

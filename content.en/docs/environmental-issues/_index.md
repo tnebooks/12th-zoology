@@ -2,8 +2,7 @@
 title: "Environmental Issues"
 weight: 13
 categories:
-  - biology
-  - zoology
+  - environmental-issues
 summary: "Addresses air, water, and noise pollution, agrochemicals, biomagnification, eutrophication, organic farming, solid and plastic waste management (4R), and EcoSan ecological sanitation."
 references:
   videos:
