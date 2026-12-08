@@ -4,8 +4,7 @@ weight: 7
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - human-health-and-diseases
 summary: "Details common bacterial, viral, fungal, protozoan, and helminthic human diseases, personal and public hygiene, adolescent drug and alcohol abuse, mental health, and lifestyle disorders."
 references:
   videos:

@@ -4,8 +4,7 @@ weight: 11
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - organisms-and-populations
 summary: "உயிரினங்கள் மற்றும் உயிரற்ற சுற்றுச்சூழல் காரணிகள், வாழிடங்கள், உயிர்த்தொகைகள், தகவமைப்புகள், இனக்கூட்ட இயல்புகள், வளர்ச்சி மாதிரிகள் மற்றும் இனக்கூட்ட இடைவினைகளை ஆராய்கிறது."
 references:
   videos:

@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - reproduction-in-organisms
 summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
 references:
   videos:

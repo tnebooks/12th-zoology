@@ -4,8 +4,7 @@ weight: 11
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - organisms-and-populations
 summary: "Examines organisms and abiotic environmental factors, habitats and biomes, physiological and behavioural adaptations, population attributes and growth models, regulation, and ecological population interactions."
 references:
   videos:

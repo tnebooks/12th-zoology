@@ -4,8 +4,7 @@ weight: 4
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - principles-of-inheritance-and-variation
 summary: "Covers multiple alleles and ABO/Rh blood group genetics, sex determination and sex-linked inheritance, karyotyping, pedigree analysis, Mendelian and chromosomal disorders, extra-chromosomal inheritance, and eugenics."
 references:
   videos:

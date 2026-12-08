@@ -4,8 +4,7 @@ weight: 5
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - molecular-genetics
 summary: "Explores DNA as the genetic material, nucleic acid structure and packaging, DNA replication, transcription, the genetic code, translation, Lac operon gene regulation, the Human Genome Project, and DNA fingerprinting."
 references:
   videos:

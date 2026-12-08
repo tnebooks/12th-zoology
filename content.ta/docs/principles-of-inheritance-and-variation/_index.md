@@ -4,8 +4,7 @@ weight: 4
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - principles-of-inheritance-and-variation
 summary: "பல்கூட்டு அல்லீல்கள், ABO மற்றும் Rh இரத்த வகை மரபியல், பால் நிர்ணயம், பால் சார்ந்த மரபுக்கடத்தல், குரோமோசோம் தொகுப்பு வரைபடம், கால்வழிப் பகுப்பாய்வு, மரபணு மற்றும் குரோமோசோம் குறைபாடுகள், குரோமோசோம் சாரா மரபுக்கடத்தல் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:

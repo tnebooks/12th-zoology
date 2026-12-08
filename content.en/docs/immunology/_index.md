@@ -2,8 +2,7 @@
 title: "Immunology"
 weight: 8
 categories:
-  - biology
-  - zoology
+  - immunology
 summary: "Explains innate and acquired immunity, lymphoid organs, antigens, antibodies and their interactions, vaccines and immunization, hypersensitivity, immunodeficiency, autoimmune diseases, and tumour immunology."
 references:
   videos:

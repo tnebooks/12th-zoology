@@ -4,8 +4,7 @@ weight: 9
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - microbes-in-human-welfare
 summary: "Highlights beneficial roles of microbes in household foods, industrial antibiotics, beverages and bioactive molecules, sewage treatment, microbial fuel cells, biogas production, and bioremediation."
 references:
   videos:

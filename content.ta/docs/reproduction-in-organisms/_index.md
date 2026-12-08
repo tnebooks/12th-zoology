@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - reproduction-in-organisms
 summary: "உயிரிகளின் பாலிலி இனப்பெருக்க முறைகள் (பிளவுறுதல், அரும்புதல், துண்டாதல், இழப்பு மீட்டல்) மற்றும் பாலினப்பெருக்கம், வாழ்க்கைச் சுழற்சி நிலைகள், கன்னி இனப்பெருக்கம் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:

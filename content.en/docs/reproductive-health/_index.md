@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - reproductive-health
 summary: "Examines reproductive health strategies, contraception and population control, statutory bans on amniocentesis, MTP, sexually transmitted infections, infertility, and assisted reproductive technologies (ART)."
 references:
   videos:

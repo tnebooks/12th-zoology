@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - human-reproduction
 summary: "Covers human male and female reproductive anatomy, spermatogenesis and oogenesis, the menstrual cycle and hygiene, fertilization, embryonic development, pregnancy, parturition, and lactation."
 references:
   videos:
