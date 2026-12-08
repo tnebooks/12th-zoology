@@ -6,7 +6,13 @@ tags:
 categories:
   - biology
   - zoology
-summary: "Source-backed Chapter 5 content from the Tamil Nadu Class 12 Zoology textbook."
+summary: "Explores DNA as the genetic material, nucleic acid structure and packaging, DNA replication, transcription, the genetic code, translation, Lac operon gene regulation, the Human Genome Project, and DNA fingerprinting."
+references:
+  videos:
+    - youtube: 8kK2zwjRV0M
+    - youtube: BTkodkRaSjQ
+    - youtube: vOE1SGBUAn0
+    - youtube: YuN7aMFnbRA
 ---
 
 # Chapter 5: Molecular Genetics
