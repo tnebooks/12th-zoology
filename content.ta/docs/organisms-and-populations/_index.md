@@ -4,8 +4,7 @@ weight: 11
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - organisms-and-populations
 summary: "உயிரினங்கள் மற்றும் உயிரற்ற சுற்றுச்சூழல் காரணிகள், வாழிடங்கள், உயிர்த்தொகைகள், தகவமைப்புகள், இனக்கூட்ட இயல்புகள், வளர்ச்சி மாதிரிகள் மற்றும் இனக்கூட்ட இடைவினைகளை ஆராய்கிறது."
 references:
   videos:
@@ -13,6 +12,32 @@ references:
     - youtube: sNncUyAM9yA
     - youtube: 926BondkZZY
     - youtube: 3bBi9cBYRAc
+  links:
+    - "[கொன்றுண்ணல் இயக்கவியல் (Wolf Sheep Predation) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Wolf%20Sheep%20Predation.nlogo)"
+    - "[லாஜிஸ்டிக் இனக்கூட்ட வளர்ச்சி மாதிரி (Logistic Growth) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[இனக்கூட்ட இயக்கவியல் (Population Dynamics) - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[சிற்றினங்களுக்கு இடையேயான போட்டி (Competition) - Biology Simulations](https://www.biologysimulations.com/competition)"
+    - "[லாஜிஸ்டிக் இனக்கூட்ட வளர்ச்சி ஆய்வகம் (Logistic Growth) - Virtual Labs](https://pev-au.vlabs.ac.in/exp/logistic-population-growth/)"
+    - "[கொன்றுண்ணி-இரை தொடர்பு (Lotka-Volterra Dynamics) - Virtual Labs](https://pevii-au.vlabs.ac.in/exp/lotka-volterra-simulation/)"
+  books:
+    - b1:
+        title: "இன்றைய விலங்கினச் சூழலியல்"
+        authors:
+          - "ம. வி. இராசேந்திரன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZt3kuIy.TVA_BOK_0001544"
+    - b2:
+        title: "சூழ்நிலையியல் : மேல்நிலை இரண்டாம் ஆண்டு"
+        authors:
+          - "ஏ. ரமேஷ்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000369"
+    - b3:
+        title: "சூழ்நிலையியல் (Ecology) தொகுதி இரண்டு"
+        authors:
+          - "சி. நாராயணசாமி"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000744"
 ---
 
 # பாடம் 11: உயிரினங்கள் மற்றும் இனக்கூட்டம்

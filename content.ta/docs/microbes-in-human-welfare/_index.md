@@ -4,8 +4,7 @@ weight: 9
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - microbes-in-human-welfare
 summary: "வீட்டு உணவுகள், தொழிற்சாலை உயிர் எதிர்பொருட்கள் மற்றும் நொதித்தல் பானங்கள், கழிவு நீர் சுத்திகரிப்பு, நுண்ணுயிரி எரிபொருள் மின்கலம், உயிர்வாயு உற்பத்தி மற்றும் உயிரியத்தீர்வில் நுண்ணுயிரிகளின் பயன்களை எடுத்துரைக்கிறது."
 references:
   videos:
@@ -13,6 +12,24 @@ references:
     - youtube: 5mhfvNpLgmo
     - youtube: 47WKmts1X5o
     - youtube: YbdkbCU20_M
+  links:
+    - "[ஈஸ்ட் நொதித்தல் செயல்முறை (Yeast Fermentation) - CUHK Virtual Lab](http://www.bch.cuhk.edu.hk/vlab2/animation/fermentation/)"
+    - "[பாக்டீரியா வளர்ச்சி வளைகோட்டு ஆய்வகம் (Bacterial Growth Curve) - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/bacterial-growth-curve/)"
+    - "[உயிர் எதிர்ப்பொருள் உணர்திறன் சோதனை (Antibiotic Susceptibility) - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/antibiotic-susceptibility-testing/)"
+    - "[நுண்ணுயிரி சாயமேற்றும் நுட்பங்கள் (Differential Staining) - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/differential-cytological-staining/)"
+    - "[உயிரி வினைகலன் உருவகப்படுத்துதல் (Virtual Bioreactor) - Virtual Labs](https://ibe-amrt.vlabs.ac.in/exp/virtual-bioreactor/)"
+    - "[உயிரியல் ஆக்ஸிஜன் தேவை மற்றும் கழிவுநீர் சுத்திகரிப்பு (BOD) - Virtual Labs](https://ee1-nitk.vlabs.ac.in/exp/determination-of-biological-oxygen/)"
+  books:
+    - b1:
+        title: "நுண்ணுயிரியல்"
+        publisher: "தமிழ் இணையக் கல்விக்கழகம்"
+        url: "https://archive.org/details/tdl.61248-nuul-nunnnnuyiriyl"
+    - b2:
+        title: "விலங்கியல் : மேல்நிலை இரண்டாம் ஆண்டு"
+        authors:
+          - "பி. எம். அண்ணாமலை"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0001155"
 ---
 
 # பாடம் 9: மனித நலனில் நுண்ணுயிரிகள்

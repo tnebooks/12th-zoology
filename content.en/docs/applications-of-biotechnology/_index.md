@@ -4,8 +4,7 @@ weight: 10
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - applications-of-biotechnology
 summary: "Covers biotechnology in medicine (recombinant insulin, vaccines, gene and stem cell therapy), molecular diagnostics (PCR, ELISA), transgenic animals, cloning, GMO risks, biosafety, and ethical regulations."
 references:
   videos:
@@ -13,6 +12,33 @@ references:
     - youtube: nEevNMyMg3Y
     - youtube: a5jmdh9AnS4
     - youtube: Qo9gcZ0r8k8
+  links:
+    - "[PCR Virtual Lab (Polymerase Chain Reaction) - Learn.Genetics](https://learn.genetics.utah.edu/content/labs/pcr/)"
+    - "[Polymerase Chain Reaction (PCR) Virtual Lab - Virtual Labs](https://mbvii-au.vlabs.ac.in/exp/polymerase-chain-reaction/)"
+    - "[Sandwich ELISA Virtual Lab - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/sandwich-elisa/)"
+    - "[Bacterial Transformation Simulation - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:de2caea1:html:1)"
+    - "[Genetic Engineering & Insulin Production - ABPI Schools](https://www.abpischools.org.uk/topics/genetic-engineering/genetic-engineering/)"
+    - "[Stem Cells Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/stem-cells/stem-cells/)"
+    - "[Animal Cloning Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/cloning/cloning/)"
+    - "[BioAgent vs. Green Zombie Toxin (Recombinant DNA) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/bioagentversionchoicepage.html)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 17: Biotechnology and Genomics"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/17-introduction"
+    - b2:
+        title: "Microbiology — Chapter 12: Modern Applications of Microbial Genetics"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/12-1-microbes-and-the-tools-of-genetic-engineering"
 ---
 
 # Chapter 10: Applications of Biotechnology

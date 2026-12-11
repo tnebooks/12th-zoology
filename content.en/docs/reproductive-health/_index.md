@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - reproductive-health
 summary: "Examines reproductive health strategies, contraception and population control, statutory bans on amniocentesis, MTP, sexually transmitted infections, infertility, and assisted reproductive technologies (ART)."
 references:
   videos:
@@ -14,6 +13,30 @@ references:
     - youtube: MAY1v_sRTIk
     - youtube: x357u5zfs1E
     - youtube: 3W8KgXRJKak
+  links:
+    - "[Karyotyping Virtual Activity (Foetal Chromosomal Analysis) - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[Logistic Population Growth Model - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[Virus Spread Simulation (STI Transmission) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Virus.nlogo)"
+    - "[Sex Hormones in Pregnancy - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+  books:
+    - b1:
+        title: "Anatomy and Physiology 2e — Chapter 27: The Reproductive System"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 43: Animal Reproduction and Development"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/43-introduction"
 ---
 
 # Chapter 3: Reproductive Health

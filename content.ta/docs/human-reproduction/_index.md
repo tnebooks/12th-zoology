@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - human-reproduction
 summary: "ஆண் மற்றும் பெண் இனப்பெருக்க மண்டலங்கள், இனச்செல் உருவாக்கம், மாதவிடாய் சுழற்சி மற்றும் சுகாதாரம், கருவுறுதல், கரு வளர்ச்சி, கர்ப்ப பராமரிப்பு, மகப்பேறு மற்றும் பாலூட்டுதல் ஆகியவற்றை விவரிக்கிறது."
 references:
   videos:
@@ -14,6 +13,26 @@ references:
     - youtube: Xh8yOLCuvgA
     - youtube: 4RE53hG0v_c
     - youtube: kwYkT6gBYWw
+  links:
+    - "[பால் ஹார்மோன்கள் மற்றும் மாதவிடாய் சுழற்சி (Menstrual Cycle) - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-the-menstrual-cycle/)"
+    - "[கர்ப்ப கால பால் ஹார்மோன்கள் (Sex Hormones in Pregnancy) - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+    - "[நாளமில்லாச் சுரப்பி மண்டலம் (Endocrine Ed) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/endocrine_edhtml5page.html)"
+    - "[இனச்செல் உருவாக்கம் - மியாசிஸ் (Snurfle Meiosis) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+  books:
+    - b1:
+        title: "மருத்துவக் களஞ்சியம் : சிறுநீரகம் மற்றும் இனவள உறுப்பு மண்டலம் (தொகுதி 10)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_602669-nuul-mruttuvk-kllnyciym-_-cirruniirkm-mrrrrum-innnvll-urruppu-mnnttlm-toku"
+    - b2:
+        title: "முதுகெலும்பிகளது கருவியல்"
+        authors:
+          - "எஸ். ஆபிரகாம்"
+        publisher: "கல்லூரி நூல் வெளியீட்டு இயக்குநரகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZI9lMyy.TVA_BOK_0001371"
+    - b3:
+        title: "உடற்செயலியல்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/tdl.1549-nuul-uttrrceyliyl-pttttppttippirrkuriytu"
 ---
 
 # பாடம் 2: மனித இனப்பெருக்கம்

@@ -2,8 +2,7 @@
 title: "Biodiversity and its Conservation"
 weight: 12
 categories:
-  - biology
-  - zoology
+  - biodiversity-and-its-conservation
 summary: "Covers biodiversity levels and patterns, India's biogeographical regions, threats and causes of biodiversity loss, IUCN Red List categories, in-situ and ex-situ conservation, habitat restoration, and the Biodiversity Act."
 references:
   videos:
@@ -11,6 +10,31 @@ references:
     - youtube: 0-PE3ve3w2w
     - youtube: vCkDxD0DV0Q
     - youtube: Aa1dGBKgGVc
+  links:
+    - "[Species in Pieces (Endangered Species Interactive)](http://www.species-in-pieces.com/)"
+    - "[Biodiversity Simulation - Biology Simulations](https://www.biologysimulations.com/biodiversity)"
+    - "[Conserving an Endangered Species Virtual Lab - Virtual Labs](https://pev-au.vlabs.ac.in/exp/conserving-endangered-species/)"
+    - "[Population Invasion: A Threat to Ecosystem - Virtual Labs](https://pev-au.vlabs.ac.in/exp/spread-pest-population/)"
+    - "[Interspecific Competition and Coexistence - Virtual Labs](https://pev-au.vlabs.ac.in/exp/interspecific-competition-coexistence/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 47: Conservation Biology and Biodiversity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/47-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 46: Ecosystems"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/46-introduction"
 ---
 
 # Chapter 12: Biodiversity and its Conservation

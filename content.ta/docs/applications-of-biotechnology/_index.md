@@ -4,8 +4,7 @@ weight: 10
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
+  - applications-of-biotechnology
 summary: "மருத்துவ உயிரி தொழில்நுட்பம் (மறுசேர்க்கை இன்சுலின், தடுப்பு மருந்துகள்), மரபணு மற்றும் மூலச்செல் சிகிச்சை, மூலக்கூறு நோயறிதல் (PCR, ELISA), மரபணு மாற்றப்பட்ட விலங்குகள், நகலாக்கம், அறம் சார்ந்த பிரச்சினைகள் மற்றும் உயிரிய பாதுகாப்பை விளக்குகிறது."
 references:
   videos:
@@ -13,6 +12,24 @@ references:
     - youtube: nEevNMyMg3Y
     - youtube: a5jmdh9AnS4
     - youtube: Qo9gcZ0r8k8
+  links:
+    - "[PCR மெய்நிகர் ஆய்வகம் (Polymerase Chain Reaction) - Learn.Genetics](https://learn.genetics.utah.edu/content/labs/pcr/)"
+    - "[பாலிமரேஸ் சங்கிலி வினை ஆய்வகம் (PCR Virtual Lab) - Virtual Labs](https://mbvii-au.vlabs.ac.in/exp/polymerase-chain-reaction/)"
+    - "[சாண்ட்விச் எலிசா ஆய்வகம் (Sandwich ELISA) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/sandwich-elisa/)"
+    - "[பாக்டீரிய மரபணு மாற்றம் (Bacterial Transformation) - LabXchange](https://www.labxchange.org/library/items/lb:LabXchange:de2caea1:html:1)"
+    - "[மரபணு பொறியியல் மற்றும் இன்சுலின் உற்பத்தி (Genetic Engineering) - ABPI Schools](https://www.abpischools.org.uk/topics/genetic-engineering/genetic-engineering/)"
+    - "[மூலச்செல்கள் (Stem Cells) - ABPI Schools](https://www.abpischools.org.uk/topics/stem-cells/stem-cells/)"
+    - "[விலங்கு நகலாக்கம் (Cloning) - ABPI Schools](https://www.abpischools.org.uk/topics/cloning/cloning/)"
+    - "[மறுசேர்க்கை டி.என்.ஏ தொழில்நுட்பம் (BioAgent: Recombinant DNA) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/bioagentversionchoicepage.html)"
+  books:
+    - b1:
+        title: "அறிவியல் தொழில்நுட்பம் தொகுதி - 7 : உயிரியல், உயிர்த் தொழில்நுட்பவியல்"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZl8jhyy.TVA_BOK_0000227"
+    - b2:
+        title: "மருத்துவக் களஞ்சியம் : மரபியல் மருத்துவம் மற்றும் நோய் எதிர்ப்பாற்றல் மண்டலத்தின் அடிப்படைகள் (தொகுதி 12)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_7de48b-nuul-mruttuvk-kllnyciym-_-mrpiyl-mruttuvm-nooy-etirppaarrrrl-mnntt"
 ---
 
 # பாடம் 10: உயிரி தொழில் நுட்பவியலின் பயன்பாடுகள்

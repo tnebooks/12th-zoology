@@ -4,8 +4,7 @@ weight: 6
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - evolution
 summary: "உயிரினத் தோற்றம், புவியியற் கால அட்டவணை, பரிணாமச் சான்றுகள் மற்றும் கோட்பாடுகள், ஹார்டி-வீன்பெர்க் கொள்கை, மனிதப் பரிணாமம், தனிமைப்படுத்துதல், சிற்றினமாக்கம் மற்றும் இன அழிவு ஆகியவற்றை விவரிக்கிறது."
 references:
   videos:
@@ -13,6 +12,33 @@ references:
     - youtube: qcFMJdiB0w8
     - youtube: p4X-aJuM_YI
     - youtube: udZUaNKXbJA
+  links:
+    - "[இயற்கைத் தேர்வு (Natural Selection) - PhET](https://phet.colorado.edu/ta/simulations/natural-selection)"
+    - "[இனக்கூட்ட மரபியல் மற்றும் ஹார்டி-வீன்பெர்க் கொள்கை (Population Genetics) - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[மரபணு நகர்வு: பாட்டில்நெக் விளைவு (Genetic Drift: Bottleneck) - Biology Simulations](https://www.biologysimulations.com/genetic-drift-bottleneck-event)"
+    - "[மரபணு நகர்வு: நிறுவனர் விளைவு (Genetic Drift: Founder Effect) - Biology Simulations](https://www.biologysimulations.com/genetic-drift-founder-effect)"
+    - "[இயற்கைத் தேர்வு மற்றும் சிற்றினமாக்கம் (Natural Selection) - Concord Consortium](https://learn.concord.org/resources/383)"
+    - "[தகவமைப்பு மற்றும் இயற்கைத் தேர்வு (Snurfle Islands) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EvoClassGames/snurfleislandshtml5page.html)"
+    - "[பரிணாமக் கிளை வரைபடம் (Phylogenetic Tree) - Virtual Labs](https://iba-amrt.vlabs.ac.in/exp/nj-tree/)"
+  books:
+    - b1:
+        title: "பரிணாமம்"
+        authors:
+          - "பொ. வினோபா"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0001154"
+    - b2:
+        title: "பரிணாமம் : பட்டப் படிப்பிற்குரிய சிறப்புப் பாடம்"
+        authors:
+          - "எஸ். ஆப்ரகாம்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000375"
+    - b3:
+        title: "உயிர்ப் பரிணாமம்"
+        authors:
+          - "கோ. ஜெயராஜ்பாண்டியன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0001152"
 ---
 
 # பாடம் 6: பரிணாமம்

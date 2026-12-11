@@ -4,8 +4,7 @@ weight: 6
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
+  - evolution
 summary: "Traces the origin of life, geological time scale, evidences and theories of evolution, natural selection, Hardy-Weinberg equilibrium, human evolution, reproductive isolation, speciation, and extinction."
 references:
   videos:
@@ -13,6 +12,42 @@ references:
     - youtube: qcFMJdiB0w8
     - youtube: p4X-aJuM_YI
     - youtube: udZUaNKXbJA
+  links:
+    - "[Natural Selection - PhET Interactive Simulations](https://phet.colorado.edu/en/simulations/natural-selection)"
+    - "[Population Genetics (Hardy-Weinberg Equilibrium) - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[Genetic Drift: Bottleneck Effect - Biology Simulations](https://www.biologysimulations.com/genetic-drift-bottleneck-event)"
+    - "[Genetic Drift: Founder Effect - Biology Simulations](https://www.biologysimulations.com/genetic-drift-founder-effect)"
+    - "[Natural Selection & Speciation - Concord Consortium](https://learn.concord.org/resources/383)"
+    - "[Snurfle Islands (Natural Selection & Adaptation) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EvoClassGames/snurfleislandshtml5page.html)"
+    - "[Phylogenetic Tree Construction (Neighbor-Joining) - Virtual Labs](https://iba-amrt.vlabs.ac.in/exp/nj-tree/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 18: Evolution and the Origin of Species"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/18-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 19: The Evolution of Populations"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/19-introduction"
+    - b3:
+        title: "Biology 2e — Chapter 20: Phylogenies and the History of Life"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/20-introduction"
 ---
 
 # Chapter 6: Evolution

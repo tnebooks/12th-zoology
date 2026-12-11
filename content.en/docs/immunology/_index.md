@@ -2,8 +2,7 @@
 title: "Immunology"
 weight: 8
 categories:
-  - biology
-  - zoology
+  - immunology
 summary: "Explains innate and acquired immunity, lymphoid organs, antigens, antibodies and their interactions, vaccines and immunization, hypersensitivity, immunodeficiency, autoimmune diseases, and tumour immunology."
 references:
   videos:
@@ -11,6 +10,41 @@ references:
     - youtube: 93hRH72nH90
     - youtube: pwKPa7W8Rso
     - youtube: Sd-yYgNrU3o
+  links:
+    - "[Conflict: Immunity (T-Cells, B-Cells & Antibodies) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/conflictimmunityhtml5page.html)"
+    - "[Immunity and Vaccinations Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/infectious-diseases-immunity/immunity-and-vaccinations/)"
+    - "[Pathogens and the Immune System - ABPI Schools](https://www.abpischools.org.uk/topics/pathogens-and-the-immune-system/pathogens-and-the-immune-system/)"
+    - "[Direct ELISA Virtual Lab - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/direct-elisa/)"
+    - "[Indirect ELISA Virtual Lab - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/indirect-elisa/)"
+    - "[Ouchterlony Double Diffusion (Antigen-Antibody Interaction) - Virtual Labs](https://ivl2-au.vlabs.ac.in/exp/ouchterlony-double-diffusion-patterns/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 42: The Immune System"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/42-introduction"
+    - b2:
+        title: "Anatomy and Physiology 2e — Chapter 21: The Lymphatic and Immune System"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-introduction"
+    - b3:
+        title: "Immunobiology: The Immune System in Health and Disease"
+        authors:
+          - "Charles A. Janeway Jr."
+          - "Paul Travers"
+          - "Mark Walport"
+        publisher: "Garland Science (NCBI Bookshelf)"
+        edition: "5th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK27100/"
 ---
 
 # Chapter 8: Immunology

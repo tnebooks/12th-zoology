@@ -2,8 +2,7 @@
 title: "உயிரிய பல்வகைத்தன்மை மற்றும் அதன் பாதுகாப்பு"
 weight: 12
 categories:
-  - biology
-  - zoology
+  - biodiversity-and-its-conservation
 summary: "உயிரிய பல்வகைத்தன்மையின் நிலைகள், இந்தியாவின் உயிர்ப்புவி மண்டலங்கள், பல்வகைத்தன்மை இழப்புக் காரணங்கள், IUCN சிவப்புப் பட்டியல், உள்வாழிட மற்றும் வெளிவாழிடப் பாதுகாப்பு, வாழிட மீளுருவாக்கம் மற்றும் உயிரிய பல்வகைத்தன்மை சட்டத்தை விளக்குகிறது."
 references:
   videos:
@@ -11,6 +10,31 @@ references:
     - youtube: 0-PE3ve3w2w
     - youtube: vCkDxD0DV0Q
     - youtube: Aa1dGBKgGVc
+  links:
+    - "[அழியும் நிலையிலுள்ள உயிரினங்கள் (Species in Pieces)](http://www.species-in-pieces.com/)"
+    - "[உயிரிய பல்வகைத்தன்மை உருவகப்படுத்துதல் (Biodiversity) - Biology Simulations](https://www.biologysimulations.com/biodiversity)"
+    - "[அழியும் உயிரினப் பாதுகாப்பு ஆய்வகம் (Conserving Endangered Species) - Virtual Labs](https://pev-au.vlabs.ac.in/exp/conserving-endangered-species/)"
+    - "[ஆக்கிரமிப்பு இனங்களும் சூழல் மண்டல அச்சுறுத்தலும் (Population Invasion) - Virtual Labs](https://pev-au.vlabs.ac.in/exp/spread-pest-population/)"
+    - "[சிற்றினப் போட்டி மற்றும் சகவாழ்வு (Competition & Coexistence) - Virtual Labs](https://pev-au.vlabs.ac.in/exp/interspecific-competition-coexistence/)"
+  books:
+    - b1:
+        title: "இன்றைய விலங்கினச் சூழலியல்"
+        authors:
+          - "ம. வி. இராசேந்திரன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZt3kuIy.TVA_BOK_0001544"
+    - b2:
+        title: "சூழ்நிலையியல் (Ecology) தொகுதி இரண்டு"
+        authors:
+          - "சி. நாராயணசாமி"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000744"
+    - b3:
+        title: "சூழ்நிலையியல், பரிணாமம், மரபியல்"
+        authors:
+          - "கே. ஆர். பாலச்சந்திர கணேசன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_115fb8-nuul-cuulllnilaiyiyl-prinnaamm-mrpiyl-_-pttttppttippukkuriy-cirrppup-p"
 ---
 
 # பாடம் 12: உயிரிய பல்வகைத்தன்மை மற்றும் அதன் பாதுகாப்பு

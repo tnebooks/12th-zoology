@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - human-reproduction
 summary: "Covers human male and female reproductive anatomy, spermatogenesis and oogenesis, the menstrual cycle and hygiene, fertilization, embryonic development, pregnancy, parturition, and lactation."
 references:
   videos:
@@ -14,6 +13,37 @@ references:
     - youtube: Xh8yOLCuvgA
     - youtube: 4RE53hG0v_c
     - youtube: kwYkT6gBYWw
+  links:
+    - "[Sex Hormones and the Menstrual Cycle - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-the-menstrual-cycle/)"
+    - "[Sex Hormones in Pregnancy - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+    - "[Endocrine Ed (Hormonal Regulation) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/endocrine_edhtml5page.html)"
+    - "[Snurfle Meiosis (Gametogenesis) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+  books:
+    - b1:
+        title: "Anatomy and Physiology 2e — Chapter 27: The Reproductive System"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+    - b2:
+        title: "Anatomy and Physiology 2e — Chapter 28: Development and Inheritance"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-introduction"
+    - b3:
+        title: "Developmental Biology"
+        authors:
+          - "Scott F. Gilbert"
+        publisher: "Sinauer Associates (NCBI Bookshelf)"
+        edition: "6th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK9983/"
 ---
 
 # Chapter 2: Human Reproduction

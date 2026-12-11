@@ -5,8 +5,7 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
+  - reproduction-in-organisms
 summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
 references:
   videos:
@@ -14,6 +13,28 @@ references:
     - youtube: 2S9RlFtdqao
     - youtube: J1GMsLL0kiA
     - youtube: 6zEo0MmEevI
+  links:
+    - "[Mitosis Mover (Cell Division) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/mitosismoverpage.html)"
+    - "[Snurfle Meiosis and Genetics - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[Cell Cycle Simulation - Biology Simulations](https://www.biologysimulations.com/cell-cycle)"
+    - "[Cell Division Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/cell-division/cell-division/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 43: Animal Reproduction and Development"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/43-introduction"
+    - b2:
+        title: "Developmental Biology"
+        authors:
+          - "Scott F. Gilbert"
+        publisher: "Sinauer Associates (NCBI Bookshelf)"
+        edition: "6th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK9983/"
 ---
 
 # Chapter 1: Reproduction in Organisms
