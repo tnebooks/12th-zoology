@@ -12,6 +12,29 @@ references:
     - youtube: i-a5TOnMyoc
     - youtube: gPSdw2_syzQ
     - youtube: 8FqlTslU22s
+  links:
+    - "[வைரஸ் மற்றும் தொற்று நோய் பரவல் (Virus Spread) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Virus.nlogo)"
+    - "[தொற்று நோய்கள் (Infectious Diseases) - ABPI Schools](https://www.abpischools.org.uk/topics/infectious-diseases-diseases/infectious-diseases/)"
+    - "[ஒட்டுண்ணி-ஓம்புயிரி இயக்கவியல் (Parasitoid-Host Dynamics) - Virtual Labs](https://pev-au.vlabs.ac.in/exp/parasitoid-host-dynamics/)"
+    - "[போதைப்பொருள் மற்றும் மூளை செயல்பாடு (Mouse Party) - Learn.Genetics](https://learn.genetics.utah.edu/content/addiction/mouse/)"
+    - "[நோய் எதிர்ப்பாற்றல் செயல்பாடு (Conflict: Immunity) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/conflictimmunityhtml5page.html)"
+  books:
+    - b1:
+        title: "மருத்துவக் களஞ்சியம் தொகுதி - 7 : தொற்று நோய்களும் பால்வினை நோய்களும்"
+        authors:
+          - "கு. கணேசன்"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZl8jhyy.TVA_BOK_0000273"
+    - b2:
+        title: "மருத்துவக் களஞ்சியம் : மூளை, மனநோய், நாளமில் சுரப்பு (தொகுதி 5)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_dc16e0-nuul-mruttuvk-kllnyciym-_-muullai-mnnnnooy-naallmil-curppu-tokuti-5-pkuti-1-"
+    - b3:
+        title: "மார்பு நோய்கள்"
+        authors:
+          - "A. கதிரேசன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZt3kuIy.TVA_BOK_0001483"
 ---
 
 # பாடம் 7: மனித நலம் மற்றும் நோய்கள்

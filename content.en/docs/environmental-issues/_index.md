@@ -10,6 +10,31 @@ references:
     - youtube: 2tCnjSzl868
     - youtube: aHJPBG3NiPQ
     - youtube: NsHPMnr7Zpg
+  links:
+    - "[The Greenhouse Effect - PhET Interactive Simulations](https://phet.colorado.edu/en/simulations/greenhouse-effect)"
+    - "[EcoDetectives: The Peril River Problem (Water Pollution & Eutrophication) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/ecodetectiveshtml5page.html)"
+    - "[Biomagnification Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/biomaghtml5page.html)"
+    - "[Biological Oxygen Demand (BOD) Virtual Lab - Virtual Labs](https://ee1-nitk.vlabs.ac.in/exp/determination-of-biological-oxygen/)"
+    - "[Dissolved Oxygen in Water Virtual Lab - Virtual Labs](https://ee2-nitk.vlabs.ac.in/exp/oxygen-in-water/)"
+    - "[Macroinvertebrates (Water Quality Bioindicators) - Biology Simulations](https://www.biologysimulations.com/macroinvertebrates)"
+    - "[Urban Suite: Pollution Model - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/Urban%20Suite/Urban%20Suite%20-%20Pollution.nlogo)"
+    - "[Single-Use Plastics and Recycling - ABPI Schools](https://www.abpischools.org.uk/topics/single-use-plastics-and-recycling/single-use-plastics-and-recycling/)"
+  books:
+    - b1:
+        title: "Textbook for Environmental Studies"
+        authors:
+          - "Erach Bharucha"
+        publisher: "University Grants Commission (UGC)"
+        url: "https://www.ugc.gov.in/oldpdf/modelcurriculum/env.pdf"
+    - b2:
+        title: "Biology 2e — Chapter 46: Ecosystems"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/46-introduction"
 ---
 
 # Chapter 13: Environmental Issues

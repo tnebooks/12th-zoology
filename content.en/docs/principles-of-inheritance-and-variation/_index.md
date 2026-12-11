@@ -12,6 +12,41 @@ references:
     - youtube: uBzz9s0_ixc
     - youtube: FGFcjf_UyFs
     - youtube: tnqO-mqfg8w
+  links:
+    - "[Blood Grouping Virtual Lab (ABO & Rh) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/blood-grouping-experiment/)"
+    - "[Monster Genetics (Mendelian & Sex-Linked Inheritance) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/monstergeneticsHTML5page.html)"
+    - "[Snurfle Meiosis 2 (Crossing Over & Dihybrid Crosses) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosis2diversityhtml5page.html)"
+    - "[Nondisjunction Simulation (Chromosomal Disorders) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/nondisjunctionpage.html)"
+    - "[Karyotyping Virtual Activity - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[Heredity Simulation - Biology Simulations](https://www.biologysimulations.com/heredity)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 12: Mendel's Experiments and Heredity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/12-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b3:
+        title: "Molecular Biology of the Cell"
+        authors:
+          - "Bruce Alberts"
+          - "Alexander Johnson"
+          - "Julian Lewis"
+        publisher: "Garland Science (NCBI Bookshelf)"
+        edition: "4th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK21054/"
 ---
 
 # Chapter 4: Principles of Inheritance and Variation

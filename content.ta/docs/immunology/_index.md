@@ -10,6 +10,24 @@ references:
     - youtube: 93hRH72nH90
     - youtube: pwKPa7W8Rso
     - youtube: Sd-yYgNrU3o
+  links:
+    - "[நோய் எதிர்ப்பாற்றல் செயல்பாடு (Conflict: Immunity) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/conflictimmunityhtml5page.html)"
+    - "[நோய்த்தடைக்காப்பு மற்றும் தடுப்பூசிகள் (Immunity & Vaccinations) - ABPI Schools](https://www.abpischools.org.uk/topics/infectious-diseases-immunity/immunity-and-vaccinations/)"
+    - "[நோய்க்கிருமிகள் மற்றும் நோய் எதிர்ப்பு மண்டலம் (Pathogens & Immune System) - ABPI Schools](https://www.abpischools.org.uk/topics/pathogens-and-the-immune-system/pathogens-and-the-immune-system/)"
+    - "[நேரடி ELISA மெய்நிகர் ஆய்வகம் (Direct ELISA) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/direct-elisa/)"
+    - "[மறைமுக ELISA மெய்நிகர் ஆய்வகம் (Indirect ELISA) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/indirect-elisa/)"
+    - "[ஆன்டிஜென்-ஆன்டிபாடி வினை (Ouchterlony Double Diffusion) - Virtual Labs](https://ivl2-au.vlabs.ac.in/exp/ouchterlony-double-diffusion-patterns/)"
+  books:
+    - b1:
+        title: "மருத்துவக் களஞ்சியம் : மரபியல் மருத்துவம் மற்றும் நோய் எதிர்ப்பாற்றல் மண்டலத்தின் அடிப்படைகள் (தொகுதி 12)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_7de48b-nuul-mruttuvk-kllnyciym-_-mrpiyl-mruttuvm-nooy-etirppaarrrrl-mnntt"
+    - b2:
+        title: "விலங்கியல் : மேல்நிலை இரண்டாம் ஆண்டு"
+        authors:
+          - "பி. எம். அண்ணாமலை"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0001155"
 ---
 
 # பாடம் 8: நோய்த்தடைக்காப்பியல்

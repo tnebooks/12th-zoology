@@ -12,6 +12,30 @@ references:
     - youtube: BTkodkRaSjQ
     - youtube: vOE1SGBUAn0
     - youtube: YuN7aMFnbRA
+  links:
+    - "[மரபணு வெளிப்பாடு அடிப்படைகள் (Gene Expression Essentials) - PhET](https://phet.colorado.edu/ta/simulations/gene-expression-essentials)"
+    - "[டி.என்.ஏ முதல் புரதம் வரை (DNA to Protein) - Concord Consortium](https://learn.concord.org/resources/130)"
+    - "[டி.என்.ஏ சடுதிமாற்றம் மற்றும் புரத உற்பத்தி (Mutations & Protein Synthesis) - Concord Consortium](https://learn.concord.org/resources/1131)"
+    - "[டி.என்.ஏ இரட்டிப்பாதல் (DNA Replication) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[புரத உற்பத்தி உருவகப்படுத்துதல் (Protein Synthesis Race) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[டி.என்.ஏ ஜெல் மின்னாற்பகுப்பு (DNA Gel Electrophoresis) - Virtual Labs](https://eb-iitkgp.vlabs.ac.in/exp/dna-gel-electrophoresis/)"
+  books:
+    - b1:
+        title: "மரபியல்"
+        authors:
+          - "பெ. மா. அண்ணாமலை"
+        publisher: "கல்லூரி நூல் வெளியீட்டு இயக்குநரகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZp9khyy.TVA_BOK_0001146"
+    - b2:
+        title: "மனிதனும் மரபியலும் : உயிரினங்களில் மரபியல்"
+        publisher: "தமிழ் இணையக் கல்விக்கழகம்"
+        url: "https://archive.org/details/tdl.23849-nuul-mnnnitnnnum-mrpiylum-uyirinnnngkllil-mrpiyl"
+    - b3:
+        title: "விலங்கியல் : மேல்நிலை இரண்டாம் ஆண்டு"
+        authors:
+          - "பி. எம். அண்ணாமலை"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0001155"
 ---
 
 # பாடம் 5: மூலக்கூறு மரபியல்

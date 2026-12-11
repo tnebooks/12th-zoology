@@ -12,6 +12,28 @@ references:
     - youtube: uBzz9s0_ixc
     - youtube: FGFcjf_UyFs
     - youtube: tnqO-mqfg8w
+  links:
+    - "[இரத்த வகை நிர்ணய ஆய்வுக்கூடம் (ABO & Rh Blood Grouping) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/blood-grouping-experiment/)"
+    - "[மரபியல் உருவகப்படுத்துதல் (Monster Genetics) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/monstergeneticsHTML5page.html)"
+    - "[குறுக்கேற்றம் மற்றும் இருபண்பு கலப்பு (Snurfle Meiosis 2) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosis2diversityhtml5page.html)"
+    - "[குரோமோசோம் பிறழ்வுகள் (Nondisjunction Simulation) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/nondisjunctionpage.html)"
+    - "[குரோமோசோம் தொகுப்பு வரைபடம் (Karyotyping Activity) - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[மரபுக்கடத்தல் உருவகப்படுத்துதல் (Heredity) - Biology Simulations](https://www.biologysimulations.com/heredity)"
+  books:
+    - b1:
+        title: "மரபியல்"
+        authors:
+          - "பெ. மா. அண்ணாமலை"
+        publisher: "கல்லூரி நூல் வெளியீட்டு இயக்குநரகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZp9khyy.TVA_BOK_0001146"
+    - b2:
+        title: "மருத்துவக் களஞ்சியம் : மரபியல் மருத்துவம் மற்றும் நோய் எதிர்ப்பாற்றல் மண்டலத்தின் அடிப்படைகள் (தொகுதி 12)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_7de48b-nuul-mruttuvk-kllnyciym-_-mrpiyl-mruttuvm-nooy-etirppaarrrrl-mnntt"
+    - b3:
+        title: "மனிதனும் மரபியலும் : உயிரினங்களில் மரபியல்"
+        publisher: "தமிழ் இணையக் கல்விக்கழகம்"
+        url: "https://archive.org/details/tdl.23849-nuul-mnnnitnnnum-mrpiylum-uyirinnnngkllil-mrpiyl"
 ---
 
 # பாடம் 4: மரபுக் கடத்தல் கொள்கைகள் மற்றும் மாறுபாடுகள்

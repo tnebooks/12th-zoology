@@ -12,6 +12,30 @@ references:
     - youtube: 5mhfvNpLgmo
     - youtube: 47WKmts1X5o
     - youtube: YbdkbCU20_M
+  links:
+    - "[Yeast Fermentation Virtual Lab Animation - CUHK Virtual Lab](http://www.bch.cuhk.edu.hk/vlab2/animation/fermentation/)"
+    - "[Bacterial Growth Curve Virtual Lab - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/bacterial-growth-curve/)"
+    - "[Antibiotic Susceptibility Testing Virtual Lab - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/antibiotic-susceptibility-testing/)"
+    - "[Differential Staining Techniques Virtual Lab - Virtual Labs](https://mvi-au.vlabs.ac.in/exp/differential-cytological-staining/)"
+    - "[Virtual Bioreactor Simulation - Virtual Labs](https://ibe-amrt.vlabs.ac.in/exp/virtual-bioreactor/)"
+    - "[Biological Oxygen Demand (Sewage Treatment) - Virtual Labs](https://ee1-nitk.vlabs.ac.in/exp/determination-of-biological-oxygen/)"
+  books:
+    - b1:
+        title: "Microbiology — Chapter 8: Microbial Metabolism"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/8-introduction"
+    - b2:
+        title: "Microbiology — Chapter 12: Modern Applications of Microbial Genetics"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/12-introduction"
 ---
 
 # Chapter 9: Microbes in Human Welfare

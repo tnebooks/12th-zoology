@@ -12,6 +12,50 @@ references:
     - youtube: BTkodkRaSjQ
     - youtube: vOE1SGBUAn0
     - youtube: YuN7aMFnbRA
+  links:
+    - "[Gene Expression Essentials - PhET Interactive Simulations](https://phet.colorado.edu/en/simulations/gene-expression-essentials)"
+    - "[DNA to Protein Interactive Model - Concord Consortium](https://learn.concord.org/resources/130)"
+    - "[From DNA Mutations to Protein Synthesis - Concord Consortium](https://learn.concord.org/resources/1131)"
+    - "[DNA Replication Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[Protein Synthesis Race - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[DNA Gel Electrophoresis (DNA Fingerprinting) - Virtual Labs](https://eb-iitkgp.vlabs.ac.in/exp/dna-gel-electrophoresis/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 14: DNA Structure and Function"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/14-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
+    - b3:
+        title: "Biology 2e — Chapter 16: Gene Expression"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/16-introduction"
+    - b4:
+        title: "Molecular Biology of the Cell"
+        authors:
+          - "Bruce Alberts"
+          - "Alexander Johnson"
+          - "Julian Lewis"
+        publisher: "Garland Science (NCBI Bookshelf)"
+        edition: "4th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK21054/"
 ---
 
 # Chapter 5: Molecular Genetics

@@ -12,6 +12,32 @@ references:
     - youtube: sNncUyAM9yA
     - youtube: 926BondkZZY
     - youtube: 3bBi9cBYRAc
+  links:
+    - "[Wolf Sheep Predation (Predator-Prey Dynamics) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Wolf%20Sheep%20Predation.nlogo)"
+    - "[Logistic Population Growth Model - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[Population Dynamics Simulation - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[Interspecific & Intraspecific Competition Simulation - Biology Simulations](https://www.biologysimulations.com/competition)"
+    - "[Logistic Population Growth Virtual Lab - Virtual Labs](https://pev-au.vlabs.ac.in/exp/logistic-population-growth/)"
+    - "[Predator-Prey Dynamics (Lotka-Volterra) - Virtual Labs](https://pevii-au.vlabs.ac.in/exp/lotka-volterra-simulation/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 44: Ecology and the Biosphere"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/44-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 45: Population and Community Ecology"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/45-introduction"
 ---
 
 # Chapter 11: Organisms and Populations

@@ -10,6 +10,30 @@ references:
     - youtube: 2tCnjSzl868
     - youtube: aHJPBG3NiPQ
     - youtube: NsHPMnr7Zpg
+  links:
+    - "[பசுமை இல்ல விளைவு (The Greenhouse Effect) - PhET](https://phet.colorado.edu/ta/simulations/greenhouse-effect)"
+    - "[நீர் மாசுபாடு மற்றும் மிகை உணவூட்டம் (EcoDetectives: Peril River) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/ecodetectiveshtml5page.html)"
+    - "[உயிரிய உருப்பெருக்கம் (Biomagnification) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EcoGames/biomaghtml5page.html)"
+    - "[உயிரியல் ஆக்ஸிஜன் தேவை (BOD) ஆய்வகம் - Virtual Labs](https://ee1-nitk.vlabs.ac.in/exp/determination-of-biological-oxygen/)"
+    - "[நீரில் கரைந்த ஆக்ஸிஜன் (Dissolved Oxygen) ஆய்வகம் - Virtual Labs](https://ee2-nitk.vlabs.ac.in/exp/oxygen-in-water/)"
+    - "[நீர் தர உயிரி சுட்டிகள் (Macroinvertebrates) - Biology Simulations](https://www.biologysimulations.com/macroinvertebrates)"
+    - "[நகர்ப்புற மாசுபாடு மாதிரி (Urban Suite: Pollution) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Curricular%20Models/Urban%20Suite/Urban%20Suite%20-%20Pollution.nlogo)"
+    - "[நெகிழி மற்றும் மறுசுழற்சி (Single-Use Plastics & Recycling) - ABPI Schools](https://www.abpischools.org.uk/topics/single-use-plastics-and-recycling/single-use-plastics-and-recycling/)"
+  books:
+    - b1:
+        title: "மனிதன், சுற்றுச்சூழல் மற்றும் வேதிப்பொருட்கள்"
+        publisher: "தமிழ் இணையக் கல்விக்கழகம்"
+        url: "https://archive.org/details/tdl.tdl_a328d3-nuul-mnnnitnnn-currrruccuullll-mrrrrum-veetipporuttkll"
+    - b2:
+        title: "சமூகமும் இயற்கையும் : சமூகவியல் புறச்சூழல் பிரச்சினைகள்"
+        authors:
+          - "இ. நோவிக்"
+        publisher: "Progress Publishers"
+        url: "https://archive.org/details/i.-novic-society-and-nature-social-and-ecological-problems-in-tamil-progress-1982"
+    - b3:
+        title: "சூழ்நிலையியல் : மேல்நிலை முதலாம் ஆண்டு"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000387"
 ---
 
 # பாடம் 13: சுற்றுச்சூழல் இடர்பாடுகள்

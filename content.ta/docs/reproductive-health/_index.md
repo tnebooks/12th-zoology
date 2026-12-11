@@ -13,6 +13,28 @@ references:
     - youtube: MAY1v_sRTIk
     - youtube: x357u5zfs1E
     - youtube: 3W8KgXRJKak
+  links:
+    - "[குரோமோசோம் தொகுப்பு வரைபடம் (Karyotyping Activity) - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[மக்கள்தொகை வளர்ச்சி மாதிரி (Logistic Growth) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[தொற்று நோய் பரவல் உருவகப்படுத்துதல் (Virus Spread) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Virus.nlogo)"
+    - "[கர்ப்ப கால ஹார்மோன்கள் (Sex Hormones in Pregnancy) - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+  books:
+    - b1:
+        title: "பால்வினை நோய்கள்"
+        authors:
+          - "ப. நா. இரங்கையா"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZMdkJly.TVA_BOK_0000974"
+    - b2:
+        title: "மருத்துவக் களஞ்சியம் தொகுதி - 7 : தொற்று நோய்களும் பால்வினை நோய்களும்"
+        authors:
+          - "கு. கணேசன்"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZl8jhyy.TVA_BOK_0000273"
+    - b3:
+        title: "மருத்துவக் களஞ்சியம் : சிறுநீரகம் மற்றும் இனவள உறுப்பு மண்டலம் (தொகுதி 10)"
+        publisher: "தமிழ் வளர்ச்சிக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/tdl.tdl_602669-nuul-mruttuvk-kllnyciym-_-cirruniirkm-mrrrrum-innnvll-urruppu-mnnttlm-toku"
 ---
 
 # பாடம் 3: இனப்பெருக்க நலன்

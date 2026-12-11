@@ -13,6 +13,24 @@ references:
     - youtube: 2S9RlFtdqao
     - youtube: J1GMsLL0kiA
     - youtube: 6zEo0MmEevI
+  links:
+    - "[மைட்டாசிஸ் செல் பிரிதல் (Mitosis Mover) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/mitosismoverpage.html)"
+    - "[மியாசிஸ் மற்றும் மரபியல் (Snurfle Meiosis) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[செல் சுழற்சி உருவகப்படுத்துதல் (Cell Cycle) - Biology Simulations](https://www.biologysimulations.com/cell-cycle)"
+    - "[செல் பிரிதல் (Cell Division) - ABPI Schools](https://www.abpischools.org.uk/topics/cell-division/cell-division/)"
+  books:
+    - b1:
+        title: "விலங்கியல் (Zoology)"
+        authors:
+          - "பெ. மா. அண்ணாமலை"
+        publisher: "தமிழ் வெளியீட்டுக் கழகம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZM2khyy.TVA_BOK_0001160"
+    - b2:
+        title: "முதுகெலும்பற்றவையின் கருவியல்"
+        authors:
+          - "தீ. சீ. வரதராசன்"
+        publisher: "தமிழ்நாட்டுப் பாடநூல் நிறுவனம் (சென்னை)"
+        url: "https://archive.org/details/dli.jZY9lup2kZl6TuXGlZQdjZt3kuMy.TVA_BOK_0001556"
 ---
 
 # பாடம் 1: உயிரிகளின் இனப்பெருக்கம்
