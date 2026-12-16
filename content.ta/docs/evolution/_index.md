@@ -8,6 +8,110 @@ categories:
 summary: "உயிரினத் தோற்றம், புவியியற் கால அட்டவணை, பரிணாமச் சான்றுகள் மற்றும் கோட்பாடுகள், ஹார்டி-வீன்பெர்க் கொள்கை, மனிதப் பரிணாமம், தனிமைப்படுத்துதல், சிற்றினமாக்கம் மற்றும் இன அழிவு ஆகியவற்றை விவரிக்கிறது."
 references:
   videos:
+    - custom:
+        title: "உயிரிகளின் மாபெரும் பரிணாம மாற்றங்கள் நிகழ எது காரணமாக இருந்தது?"
+        desc: "உயிரினத்தோற்றம் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4fe33190-dd47-11ee-8137-537bdbfc81f8.mp4"
+    - custom:
+        title: "பரிணாமக் கோட்பாடு உண்மையிலேயே முக்கியத்துவமானதா?"
+        desc: "உயிரினத்தோற்றம் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e949380-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "நிலத்தியல் கால அட்டவணை"
+        desc: "பாலியோசோயிக் பெருங்காலம்மீசோ சோயிக் பெருங்காலம்சீனோசோயிக் பெருங்காலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bce8-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "புவியியற் கால அட்டவணை- பகுதி 1"
+        desc: "பாலியோசோயிக் பெருங்காலம்மீசோ சோயிக் பெருங்காலம்சீனோசோயிக் பெருங்காலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53a3936f-403b-4144-890e-05729cc8b3e8.mp4"
+    - custom:
+        title: "முன்னோடி உயிரினங்களின் உருவாக்கம்"
+        desc: "முன்னோடி உயிரினங்களின் உருவாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcc1-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "யூரே மற்றும் மில்லரின் சோதனை"
+        desc: "யூரே மில்லர் சோதனையின் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0aef8a90-ad7e-11ef-b9e1-67bc7dfd2390.mp4"
+    - custom:
+        title: "பரிணாமத்திற்கான சான்றுகள்"
+        desc: "எஞ்சிய உடல் பகுதிகள் (Actual Remains)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ac8d540-767a-11ef-84e7-f744781a2ac5.%20Evidences%20for%20Evolution_480"
+    - custom:
+        title: "ஒப்பீட்டு உள்ளமைப்பியல் சான்றுகள்"
+        desc: "அமைப்பொத்த உறுப்புகள் (Homologous Structures)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcdc-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "பரிணாமத்திற்க்கான மூலக்கூறு சான்றுகள்"
+        desc: "மூலக்கூறு சான்றுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/298ae9c0-7a40-11ef-a91d-11edb610e076.%20Molecular%20Evidences%20for%20Evolution_480"
+    - custom:
+        title: "லாமார்க்கின் கோட்பாடு"
+        desc: "பயன்படு மற்றும் பயன்படாக் கோட்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d06-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "டார்வினின் இயற்கைத் தேர்வு கோட்பாடு"
+        desc: "மிகை இனப்பெருக்கம் (அல்லது) அளவற்ற பிறப்பித்தல் திறன்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcca-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "திடீர் மாற்றக் கோட்பாடு"
+        desc: "திடீர் மாற்றக் கோட்பாட்டின் சிறப்புப் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654cf1-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "நவீன உருவாக்கக் கோட்பாடு"
+        desc: "மரபணு திடீர் மாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bcf6b1b5-4ebc-4366-b4ee-772a9a6f952c.mp4"
+    - custom:
+        title: "மனித இனத்தால் உருவாகும் பரிணாமம்"
+        desc: "தொழிற்சாலை மெலனினாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce5-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தகவமைப்புப் பரவல் – டார்வினின் குருவிகள்"
+        desc: "தகவமைப்புப் பரவல் விளக்கம் குவி பரிணாமம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcbb-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "தகவமைப்புப் பரவல் – ஆஸ்திரேலியப் பை பாலூட்டிகள் மற்றும் வட அமெரிக்க நஞ்சுக்கொடி பாலுட்டிகள்"
+        desc: "டார்வினின் குருவிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/987fbff0-20e7-4b17-903e-d852a247b5f6.mp4"
+    - custom:
+        title: "இயற்கை தேர்வு"
+        desc: "தேர்வு முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/683219a0-3224-11ef-a59a-fb9dbcc9c760.mp4"
+    - custom:
+        title: "மரபணு ஓட்டம்"
+        desc: "மரபணு ஓட்டம் -விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/08680c40-b227-11ef-a33c-b39e8f7ac852.mp4"
+    - custom:
+        title: "மரபிய நகர்வு"
+        desc: "மரபியல் நகர்வு-விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bce5-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "ஹார்டி வீன்பெர்க் கொள்கை"
+        desc: "ஹார்டி வீன்பெர்க் கொள்கை விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a166d5e0-7734-11ee-a071-c9f3defe643e.mp4"
+    - custom:
+        title: "மனிதனின் தோற்றம்- மனித இடப்பெயர்வு மற்றும் தோலின் நிறம்"
+        desc: "மனிதனின் தோற்றம் மற்றும் பரிணாமம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dcfc1260-73ef-11ef-b23c-59c272a840a3.mp4"
+    - custom:
+        title: "தனிமைப்படுத்துதல் முறைகள்"
+        desc: "சுற்றுச் சூழல் தனிமைப்படுத்துதல் அல்லது வாழிடத் தனிமைப்படுத்துதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce8-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தனிமைப்படுத்தல் முறைகள் - பகுதி 1"
+        desc: "சுற்றுச் சூழல் தனிமைப்படுத்துதல் அல்லது வாழிடத் தனிமைப்படுத்துதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17bbb9d5-3b04-4c3d-8286-e06ff85d8c4f.mp4"
+    - custom:
+        title: "சிற்றினமாக்கம்"
+        desc: "ஓரிடச் சிற்றினமாக்கம் (அல்லது) இனப்பெருக்கம் சார்ந்த சிற்றினமாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/acda1920-5df1-11ee-b58e-23d4c2e7b7e1.mp4"
+    - custom:
+        title: "விலங்குகள் மரபற்றுப்போதல்"
+        desc: "சிற்றினம் மரபற்று போதல்பெருந்திரள் மரபற்று போதல்உலக அளவில் மரபற்று போதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee3dbe40-fffc-11ef-b2b9-4d248a2557cb.mp4"
+    - custom:
+        title: "விலங்குகள் மரபற்று போதல்"
+        desc: "சிற்றினம் மரபற்று போதல்பெருந்திரள் மரபற்று போதல்உலக அளவில் மரபற்று போதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcdf-feeb-11ef-80fb-29a65bc2a44b.mp4"
     - youtube: rMuj2MGeIAc
     - youtube: qcFMJdiB0w8
     - youtube: p4X-aJuM_YI

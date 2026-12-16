@@ -8,6 +8,58 @@ categories:
 summary: "பாக்டீரியா, வைரஸ், பூஞ்சை, புரோட்டோசோவா மற்றும் குடற்புழுவின மனித நோய்கள், தனிப்பட்ட மற்றும் பொதுச் சுகாதாரம், போதை மருந்து மற்றும் மதுப்பழக்கம், மன நலன் மற்றும் வாழ்க்கை முறைக் குறைபாடுகளை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "மனிதர்களில் காணப்படும் பொதுவான நோய்கள் - பகுதி 1"
+        desc: "உடல்நலம் அறிமுகம்  முக்கியத்துவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6532e65-fd26-4c58-ad5e-928f40c7460a.mp4"
+    - custom:
+        title: "பாக்டீரியா நோய்கள் - I"
+        desc: "பாக்டீரியா நோய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d30-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "பாக்டீரியா நோய்கள்- II"
+        desc: "பாக்டீரியா நோய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d33-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "வைரஸ் நோய்கள்- I"
+        desc: "வைரஸ்  நோய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "வைரஸ் நோய்கள் - II"
+        desc: "வைரஸ்  நோய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742e-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "அமீபிக் சீதபேதி"
+        desc: "amoebiasis ஆப்பிரிக்கா தூக்க வியாதி காலா அசார்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மலேரியா"
+        desc: "பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி (Life cycle of Plasmodium)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f5-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மனிதனுள் பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி"
+        desc: "பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி (Life cycle of Plasmodium)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f8-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "கொசுவினுள் பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி"
+        desc: "பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி (Life cycle of Plasmodium)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573fb-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மலேரியாவின் அறிகுறிகள்"
+        desc: "பிளாஸ்மோடியத்தின் வாழ்க்கைச் சுழற்சி (Life cycle of Plasmodium)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657416-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தடுப்புமுறை"
+        desc: "தடுப்புமுறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740a-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "விடலைப் பருவம் - தவறான போதை மருந்து மற்றும் மதுப்பழக்கம்"
+        desc: "போதை மருந்து விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dffee650-06bb-11ef-82b9-11d5214de659.mp4"
+    - custom:
+        title: "போதை மருந்துகள் மற்றும் மதுவினால் உண்டாகும் விளைவுகள்"
+        desc: "போதை மருந்துகள் மற்றும் மதுவினால் உண்டாகும் விளைவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14c40760-5949-11ee-9dae-1b397e13f725.mp4"
     - youtube: LtnfXK19N7s
     - youtube: i-a5TOnMyoc
     - youtube: gPSdw2_syzQ

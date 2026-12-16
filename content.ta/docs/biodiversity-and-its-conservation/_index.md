@@ -6,6 +6,38 @@ categories:
 summary: "உயிரிய பல்வகைத்தன்மையின் நிலைகள், இந்தியாவின் உயிர்ப்புவி மண்டலங்கள், பல்வகைத்தன்மை இழப்புக் காரணங்கள், IUCN சிவப்புப் பட்டியல், உள்வாழிட மற்றும் வெளிவாழிடப் பாதுகாப்பு, வாழிட மீளுருவாக்கம் மற்றும் உயிரிய பல்வகைத்தன்மை சட்டத்தை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மையின் அடுக்குகள்"
+        desc: "உயிரிய பல்வகைத்தன்மையின் அடுக்குகள்  -மரபியல் பல்வகைத்தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8a85bd30-00b0-11f0-a319-fd9443d41dd3.mp4"
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மையின் முக்கியத்துவம்"
+        desc: "ரிவெட் பாப்பர் கருதுககோள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f2d4f44-4f73-44f4-83a0-034ab2ecd415.mp4"
+    - custom:
+        title: "இந்தியாவின் உயிர்ப்புவி மண்டலங்கள் - பகுதி 1"
+        desc: "இமயமலைக்கு அப்பாலுள்ள  மண்டலம் மற்றும் இமய மலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/203963d1-acf1-4efb-ab63-342a4dfa9224.mp4"
+    - custom:
+        title: "இந்தியாவின் உயிர்ப்புவி மண்டலங்கள் - பகுதி 2"
+        desc: "இந்திய பாலைவனம் மற்றும் குறை -வறட்சி மண்டலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/45d81785-4321-4d90-97c1-d4041a527c4a.mp4"
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மை இழப்பிற்கான காரணங்கள் 1"
+        desc: "வாழிட இழப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0ed88f0-e377-11ee-9a87-135f42d12877.mp4"
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மைக்கு ஏற்பட்டுள்ள அச்சுறுத்தல்கள் பகுதி 1"
+        desc: "வாழிட இழப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f5519ab-1f5b-4718-850d-3b040773beb6.mp4"
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மைக்கு ஏற்பட்டுள்ள அச்சுறுத்தல்கள் பகுதி 2"
+        desc: "வாழிட இழப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76a2fc2e-3e22-4e65-b026-40ba74d30dc4.mp4"
+    - custom:
+        title: "உயிரிய பல்வகைத்தன்மை இழப்பிற்கான காரணங்கள்  பகுதி 2"
+        desc: "உயிரிய பல்வகைத்தன்மை இழப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/33f22e50-8ed2-11ee-8f7d-81f7d6faecae.mp4"
     - youtube: iUG4uCWvAVI
     - youtube: 0-PE3ve3w2w
     - youtube: vCkDxD0DV0Q

@@ -8,6 +8,122 @@ categories:
 summary: "மரபணுப் பொருளாக டி.என்.ஏ, நியூக்ளிக் அமில அமைப்பு, டி.என்.ஏ இரட்டிப்பாதல், படியெடுத்தல், மரபணுக் குறியீடுகள், மொழிபெயர்த்தல், மரபணு வெளிப்பாடு நெறிப்படுத்தல், மனித மரபணுத் திட்டம் மற்றும் டி.என்.ஏ ரேகை அச்சிடல் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "மரபணு என்றால் என்ன?"
+        desc: "ஒரு மரபணு ஒரு நொதி கோட்பாடு மற்றும் ஒரு மரபணு ஒரு பாலிபெப்டைடு கோட்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b5494b00-dd47-11ee-8137-537bdbfc81f8.mp4"
+    - custom:
+        title: "மரபணு பொருளுக்கான தேடல்"
+        desc: "மரபணு பொருளுக்கான தேடல் - கிரிஃபித் சோதனை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db603803-1d5f-451f-a642-75338888ccfb.mp4"
+    - custom:
+        title: "ஏவரி குழுவினரின் தோற்ற மாற்று சோதனை 1944"
+        desc: "மரபணு பொருளுக்கான தேடல் - ஏவரி மெக்லியாடு  சோதனை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce2-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "ஹெர்ஷே மற்றும் சேஸ் (கலக்கி) பரிசோதனை"
+        desc: "T2 பாக்டீரியோஃபேஜ்ஜை பயன்படுத்தி செய்யப்பட்ட ஹார்ஷே மற்றும் சேஸ் சோதனைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcd0-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "T2 பாக்டீரியோபேஜ்ஜை பயன்படுத்தி செய்யப்பட்ட ஹெர்ஷே மற்றும் சேஸ் பரிசோதனை"
+        desc: "T2 பாக்டீரியோஃபேஜ்ஜை பயன்படுத்தி செய்யப்பட்ட ஹார்ஷே மற்றும் சேஸ் சோதனைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d4b63f2e-ab0a-4189-a85f-66fcb895644b.mp4"
+    - custom:
+        title: "டி..என்.ஏ என்றால் என்ன? அது எவ்வாறு வேலை செய்கிறது?"
+        desc: "நியுக்ளிக் அமிலம் என்றால் என்ன?அதன் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dd0cff90-d24f-11ee-85b4-6d4cbc7d0b53.mp4"
+    - custom:
+        title: "RNA உலகம் கோட்பாடு"
+        desc: "ஆர்.என்.ஏ உலகம் - ஆர்.என்.ஏ வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ae26d450-767b-11ef-9028-7f77f448f1dc.%20RNA%20HYPOTHESIS_480"
+    - custom:
+        title: "டி.என்.ஏ,விற்கும் ஆர்.என்.ஏ.விற்கும் இடையே உள்ள வேறுபாடுகள் என்ன?"
+        desc: "ஆர்.என்.ஏ வை விட டி.என்.ஏ மேம்பட்ட மரபுப் பொருள்- ஏன்?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b636ade0-06ec-11ef-96fc-7bd016224442.mp4"
+    - custom:
+        title: "புரோகேரியோட்டின்  டி.என்.ஏ திருகுச் சுழலின் பொதிவு"
+        desc: "செல்லுக்குள் டி.என்.ஏ பொதித்து வைக்கப்பட்டது எவ்வாறு?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/16249f00-0039-11f0-adfd-e34750911ab9.mp4"
+    - custom:
+        title: "யூகேரியோட்டின் டி.என்.ஏ திருகுச் சுழலின் பொதிவு"
+        desc: "நியுக்ளியோசோம்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b608470-fcbc-11ee-81a2-c7599b3ebca7.mp4"
+    - custom:
+        title: "நியூக்ளியோசோமின் உருவாக்கம்"
+        desc: "நியுக்ளியோசோம்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/32521220-53ff-11ef-a207-ed71543eb5e3.mp4"
+    - custom:
+        title: "டி.என்.ஏ இரட்டிப்பாதலுக்கான  சோதனை வழி உறுதியாக்கம்"
+        desc: "டி.என்.ஏ இரட்டிப்பாதலுக்கான சோதனை வழி உறுதியாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8129740-dd39-11ee-9a84-9b492ee5ef81.mp4"
+    - custom:
+        title: "நொதிகளும் DNA இரட்டித்தல் செயல்முறையும்"
+        desc: "நொதிகளும் இரட்டிப்பாதல்முறையும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcd3-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "படி எடுத்தல் அலகு மற்றும் மரபணு"
+        desc: "படியெடுத்தல் அலகு மற்றும் மரபணு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d12-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "புரோகேரியோட்டுகளில் படியெடுத்தல் நிகழ்முறை"
+        desc: "புரோகேரியோட்டுகளில் படியெடுத்தல் நிகழ்முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2c26690-ee8d-11ee-90eb-b585974cd1ac.mp4"
+    - custom:
+        title: "படி எடுத்தல் நிகழ்முறை"
+        desc: "புரோகேரியோட்டுகளில் படியெடுத்தல் நிகழ்முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654cfa-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "யுகேரியோட்டுகளில் படியெடுத்தல் நிகழ்முறை"
+        desc: "யுகேரியோட்டுகளில் படியெடுத்தல் நிகழ்முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b479760-d72f-11ee-940d-57c06b5168d1.mp4"
+    - custom:
+        title: "மரபணுக் குறியீடுகள்"
+        desc: "மரபணுக் குறியீடுகளின் கண்டுபிடிப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7046140-e363-11ee-8990-3359d002a2b6.mp4"
+    - custom:
+        title: "tRNA வின் குளோவர் இலை மாதிரி"
+        desc: "கடத்து ஆர்.என்.ஏ அமைப்பு விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d0f-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "கடத்து ஆர்.என்.ஏ (tRNA) இணைப்பு மூலக்கூறு"
+        desc: "கடத்து ஆர்.என்.ஏ அமைப்பு விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b161724-0db4-4419-b332-8f9b33e68fc2.mp4"
+    - custom:
+        title: "மொழி பெயர்த்தல் பகுதி 2"
+        desc: "மொழிபெயர்த்தல் என்றால் என்ன? மொழி பெயர்த்தல் ஒரு அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66135bf0-7340-11ee-9148-7dc78493d977.mp4"
+    - custom:
+        title: "மொழி பெயர்த்தல் பகுதி-1"
+        desc: "மொழிபெயர்த்தல் என்றால் என்ன? மொழி பெயர்த்தல் ஒரு அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40dbdf70-049e-11ef-b071-5fae930124d0.mp4"
+    - custom:
+        title: "மரபணு வெளிப்பாட்டை நெறிப்படுத்துதல்"
+        desc: "ஓபரான் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3d53970-f1c4-11ee-bc7f-3b3957cdff41.mp4"
+    - custom:
+        title: "லேக் ஓபரான்"
+        desc: "ஓபரான் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40243640-11e6-11ef-8590-d901ce6444b7.mp4"
+    - custom:
+        title: "மனித மரபணுத் திட்டம்"
+        desc: "மனித மரபணு திட்டத்தின் இலக்குகள் மற்றும் வழிமுறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ae67480-2403-11ef-bdb4-896530a7bfd4.mp4"
+    - custom:
+        title: "மனித மரபணுத் திட்டம்"
+        desc: "மனித மரபணு திட்டத்தின் இலக்குகள் மற்றும் வழிமுறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/603aff60-eac9-11ef-9603-43aa55d615a8.mp4"
+    - custom:
+        title: "மனித மரபணுத் திட்டம் பகுதி - 2"
+        desc: "மனித மரபணு திட்டத்தின் சிறப்பியல்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e47cb60-3e91-11ef-a0d9-61b6a90fbc3a.mp4"
+    - custom:
+        title: "டி.என்.ஏ ரேகை அச்சிடல் தொழில்நுட்பம் பகுதி 1"
+        desc: "டி.என்.ஏ ரேகை அச்சிடல் தொழில்நுட்பம் என்றால் என்ன? ஏன்?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cefdf060-f425-11ee-90fd-1b32ac413966.mp4"
+    - custom:
+        title: "டி.என்.ஏ ரேகை அச்சிடல் தொழில்நுட்பம் பகுதி 2"
+        desc: "டி.என்.ஏ ரேகை அச்சிடல் தொழில்நுட்பத்தின் படிநிலைகள் •"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61830b80-172d-11ef-bf1f-531f65203137.mp4"
     - youtube: 8kK2zwjRV0M
     - youtube: BTkodkRaSjQ
     - youtube: vOE1SGBUAn0

@@ -9,6 +9,50 @@ categories:
 summary: "ஆண் மற்றும் பெண் இனப்பெருக்க மண்டலங்கள், இனச்செல் உருவாக்கம், மாதவிடாய் சுழற்சி மற்றும் சுகாதாரம், கருவுறுதல், கரு வளர்ச்சி, கர்ப்ப பராமரிப்பு, மகப்பேறு மற்றும் பாலூட்டுதல் ஆகியவற்றை விவரிக்கிறது."
 references:
   videos:
+    - custom:
+        title: "ஆண் இனப்பெருக்க மண்டலம் - பகுதி 1"
+        desc: "அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8193ca70-11ea-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "ஆண் இனப்பெருக்க மண்டலம் - பகுதி 2"
+        desc: "விந்தக சுரப்பிகள் , இனபெருக்க உறுப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/24d285f0-d550-11ed-996a-07a6392ff0d6.mp4"
+    - custom:
+        title: "பெண் இனப்பெருக்க மண்டலம் - பகுதி 1"
+        desc: "அண்டகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d27bfab0-fe2c-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "பெண் இனப்பெருக்க மண்டலம் - பகுதி 2"
+        desc: "புற இனபெருக்க உறுப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a0b95f80-fe2d-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "இனச்செல் உருவாக்கம் - விந்து செல் உருவாக்கம்"
+        desc: "விந்து செல் உருவாக்கம் (Spermatogenesis)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/014986d0-5947-11ee-83d0-d999edcdf607.mp4"
+    - custom:
+        title: "அண்ட செல் உருவாக்கம் மற்றும் அண்ட செல்லின் அமைப்பு"
+        desc: "அண்ட  செல் உருவாக்கம் (oogenesis)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3042e850-1257-11ee-9d0c-73f48b7f1d19.mp4"
+    - custom:
+        title: "மாதவிடாய் சுழற்சி"
+        desc: "மாதவிடாய்  நிலை , பெருகு நிலை , அண்ட செல் விடுபடு நிலை , சுரப்பு நிலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/30675cb0-dec4-11ed-959e-67596098650c.mp4"
+    - custom:
+        title: "மாதவிடாய் கோளாறுகள்"
+        desc: "மாதவிடாய் கோளாறுகள், மாதவிடாய் நிறைவு (Menopause)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/761be370-11eb-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "கருவுறுதல் மற்றும் கரு பதித்தல்"
+        desc: "கருவுறுதல் விளக்கம் , திறநேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/560c3a20-11ec-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "கர்ப்ப பராமரிப்பு மற்றும் கரு வளர்ச்சி"
+        desc: "கருக்கோள அடுக்குகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13ab9ee0-eb32-11ed-a490-d9c8efd5fdec.mp4"
+    - custom:
+        title: "மகப்பேறு மற்றும் பாலூட்டுதல்"
+        desc: "மகப்பேறு (Parturition)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ea0c3f0-e6a7-11ed-ad60-49601203791f.mp4"
     - youtube: 6k8jBdRIrTc
     - youtube: Xh8yOLCuvgA
     - youtube: 4RE53hG0v_c

@@ -8,6 +8,114 @@ categories:
 summary: "பல்கூட்டு அல்லீல்கள், ABO மற்றும் Rh இரத்த வகை மரபியல், பால் நிர்ணயம், பால் சார்ந்த மரபுக்கடத்தல், குரோமோசோம் தொகுப்பு வரைபடம், கால்வழிப் பகுப்பாய்வு, மரபணு மற்றும் குரோமோசோம் குறைபாடுகள், குரோமோசோம் சாரா மரபுக்கடத்தல் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "பல் கூட்டு அல்லீல்கள்"
+        desc: "அல்லீல்கள் மற்றும் பல் கூட்டு அல்லீல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc8d9e05c27b4646904310a972c355d6.mp4"
+    - custom:
+        title: "Multiple Alleles"
+        desc: "அல்லீல்கள் மற்றும் பல் கூட்டு அல்லீல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732604_V1_1080.mp4"
+    - custom:
+        title: "ABO இரத்த வகைகள்"
+        desc: "ABO இரத்த வகைகளின் மரபியல் அடிப்படை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77ac82eea57a4aa1b4cb06ca5ef8f390.mp4"
+    - custom:
+        title: "ABO Blood Grouping"
+        desc: "ABO இரத்த வகைகளின் மரபியல் அடிப்படை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732607_%20V1_1080.mp4"
+    - custom:
+        title: "ABO Blood Grouping"
+        desc: "ABO இரத்த வகைகளின் மரபியல் அடிப்படை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732607_V1_1080.mp4"
+    - custom:
+        title: "RH காரணி"
+        desc: "Rh காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/68f3feb9df7643999713d1509acdba1d.mp4"
+    - custom:
+        title: "Rh factor"
+        desc: "Rh காரணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732608%20_V1%20_1080.mp4"
+    - custom:
+        title: "Rh காரணி - ஃபிஷர் மற்றும் ரேஸ் கருதுகோள்"
+        desc: "Rh காரணியின் மரபுவழிக் கட்டுப்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d57-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Rh காரணி - வெய்னர் கருதுகோள்"
+        desc: "Rh காரணியின் மரபுவழிக் கட்டுப்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d5a-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "எரித்ரோபிளாஸ்டோசிஸ் ஃபீடாலிஸ்"
+        desc: "எரித்ரோபிளாஸ்டோசிஸ் ஃபீடாலிஸ்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4cca5f60-fffb-11ef-b2b9-4d248a2557cb.mp4"
+    - custom:
+        title: "குரோமோசோம் அடிப்படையிலான பால் நிர்ணயம்"
+        desc: "பால் நிர்ணயம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8d7ffbf42854d58a20a647eae525228.mp4"
+    - custom:
+        title: "Chromosomal basis of Sex Determination - Part 1"
+        desc: "பால் நிர்ணயம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732612_V1_1080.mp4"
+    - custom:
+        title: "Y-குரோமோசோம்"
+        desc: "Y குரோமோசோம் மற்றும் ஆண்களின் வளர்ச்சி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3b4-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "பால் நிர்ணயம் - பகுதி 2"
+        desc: "பழ பூச்சிகளில் மரபணு சமநிலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d218e510-8a5a-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "பார் உறுப்புகள்"
+        desc: "அளவு ஈடு செய்தல் பார் உறுப்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c39c-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "நிறக்குருடு - 1"
+        desc: "X சார்ந்த மரபணுவின் மரபுக்கடத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d45-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "பால் சார்ந்த மரபுக்கடத்தல் பகுதி 1"
+        desc: "X சார்ந்த மரபணுவின் மரபுக்கடத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9ff7eb4e-9491-4c4e-a3ab-3307e5425f30.mp4"
+    - custom:
+        title: "ஹீமோஃபிலியா"
+        desc: "X - சார்ந்த மரபணுவின் மரபு கடத்தல்  - இரத்தக்கசிவு நோய்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d5d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "நிறக்குருடு - 2"
+        desc: "X- சார்ந்த மரபணுவின் மரபு கடத்தல் - நிறக்குருடு - இயல்பான பார்வையுடைய பெண் நிறக்குருடு ஆண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d48-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "பால் சார்ந்த மரபுக்கடத்தல் பகுதி 2"
+        desc: "X- சார்ந்த மரபணுவின் மரபு கடத்தல் - நிறக்குருடு - இயல்பான பார்வையுடைய பெண் நிறக்குருடு ஆண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad3af701-6e6e-4835-91a2-1a2bd5264138.mp4"
+    - custom:
+        title: "நிறக்குருடு - 3"
+        desc: "X - சார்ந்த மரபணுவின் மரபு கடத்தல் - நிறக்குருடு - இயல்பான பார்வையுடைய ஆண் நிறக்குருடு பெண்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d4b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "குரோமோசோம் தொகுப்பு வரைபடம்"
+        desc: "குரோமோசோம் தொகுப்பு வரைபடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d69-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "மரபுக்கால் வழித்தொடர் பகுப்பாய்வு பகுதி - 1"
+        desc: "மரபுக்கால் வழித் தொடர் பகுப்பாய்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d57933e2-b1b8-43e5-9a28-c19937955bbf.mp4"
+    - custom:
+        title: "மரபுக்கால் வழித்தொடர் பகுப்பாய்வு பகுதி - 2"
+        desc: "மரபுக்கால் வழி மரபுத்தொடரில் பயன்படுத்தப்படும் குறியீடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/09ac4837-6f77-41db-bfdf-c1cc2df11962.mp4"
+    - custom:
+        title: "சைட்டோபிளாச வழி மரபு கடத்தல்"
+        desc: "சைட்டோபிளாச வழி மரபு கடத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3a8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "குரோமோசோம் சாரா மரபுக் கடத்தல்"
+        desc: "சைட்டோபிளாச வழி மரபு கடத்தல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8339fd5-875f-4a39-85dd-be544ec22666.mp4"
+    - custom:
+        title: "இனமேம்பாட்டியல், புறத்தோற்ற மேம்பாட்டியல் மற்றும் சூழ்நிலை மேம்பாட்டியல்"
+        desc: "இனமேம்பாட்டியல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8ae6c1a-95a4-4a26-a8dd-300cab0b1d46.mp4"
     - youtube: s007ymxEXwY
     - youtube: uBzz9s0_ixc
     - youtube: FGFcjf_UyFs

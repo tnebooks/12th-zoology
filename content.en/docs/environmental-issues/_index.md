@@ -6,6 +6,66 @@ categories:
 summary: "Addresses air, water, and noise pollution, agrochemicals, biomagnification, eutrophication, organic farming, solid and plastic waste management (4R), and EcoSan ecological sanitation."
 references:
   videos:
+    - custom:
+        title: "Air pollution - sources and effects"
+        desc: "Sources of pollutants"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2aadad60-000f-11f0-a525-e511cf6553d7.mp4"
+    - custom:
+        title: "Control measures of air pollution"
+        desc: "Air act, Traffic emissions standards, The green bench,  swatch Bharat Abhiyan and Air quality index."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f11bc0d0-0010-11f0-84fe-81bb0d64730f.mp4"
+    - custom:
+        title: "Water Pollution"
+        desc: "sources of water pollution - point, Non-point, leakes, spills, municipal, industrial, Agriculture"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0f3da3b-cf6f-4b6e-ac3c-95f8c07d3a07.mp4"
+    - custom:
+        title: "Noise Pollution"
+        desc: "sources, effects, control, and Legal protection."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4844f519-9f1d-4c89-b900-994047d99db7.mp4"
+    - custom:
+        title: "BIOMAGNIFICATION"
+        desc: "DDT"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2be62e94-e1f4-48bb-aa42-92c6f806134c.mp4"
+    - custom:
+        title: "Biomagnification"
+        desc: "DDT"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0276d7c8-0300-48e9-94bc-644fbfb6bc51.mp4"
+    - custom:
+        title: "Eutrophication"
+        desc: "Oligotrophic, mesotrophic and Cultural Eutrophication."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ba3f8848-8e5b-4ea0-ac13-93b388939016.mp4"
+    - custom:
+        title: "Solid Waste Management - Part 1"
+        desc: "Solid Waste"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e6ab3f4-3317-47b9-bb26-dd1b46b1f2cb.mp4"
+    - custom:
+        title: "Solid Waste Management - Part 2"
+        desc: "Resedential, industrial, commercial, Institutional, Construction and Demolition, Agriculture, Biomedical, E- Waste"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bacdd58-c4b9-4bcc-8571-8f82be36b0f5.mp4"
+    - custom:
+        title: "RADIOACTIVE WASTE"
+        desc: "Methods of disposal of radioactive wastes."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8adbcb4f-d4c5-4eea-a561-f88e95f09c22.mp4"
+    - custom:
+        title: "RADIOACTIVE WASTE CONTROL & MANAGEMENT"
+        desc: "Methods of disposal of radioactive wastes."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a59fbdf-76fa-40ba-831c-90a29ea4c3a6.mp4"
+    - custom:
+        title: "MEDICAL WASTE"
+        desc: "Management and waste disposal"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf654b4a-b13f-4a41-b932-ba11e799338a.mp4"
+    - custom:
+        title: "E-WASTE"
+        desc: "CRT, Pb, Hg, Co, PCB"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8125886-58d1-469b-92af-c6fd854c73df.mp4"
+    - custom:
+        title: "Plastics wastes- Solutions"
+        desc: "Solutions and Remedies - 4 R"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99193a1d-5a18-4ced-b568-6952cde8baa9.mp4"
+    - custom:
+        title: "Ecosan Toilets"
+        desc: "Dry composting toilets, recycle and recovery of nutrients."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85232bb2-00b2-4f49-a2fb-9a83dd08d4d9.mp4"
     - youtube: MrAEcdV2IcA
     - youtube: 2tCnjSzl868
     - youtube: aHJPBG3NiPQ

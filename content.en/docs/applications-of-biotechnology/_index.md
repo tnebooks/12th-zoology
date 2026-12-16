@@ -8,6 +8,78 @@ categories:
 summary: "Covers biotechnology in medicine (recombinant insulin, vaccines, gene and stem cell therapy), molecular diagnostics (PCR, ELISA), transgenic animals, cloning, GMO risks, biosafety, and ethical regulations."
 references:
   videos:
+    - custom:
+        title: "Introduction and Recombinant Human Insulin"
+        desc: "Applications of biotechnology - introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6a611ccde80b440cbd81e5e2fe56161f.mp4"
+    - custom:
+        title: "Human Alpha Lactalbumin & Interferon"
+        desc: "Human alpha lactalbumin"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/370d5320-e789-11ee-8495-43af7ebee707.mp4"
+    - custom:
+        title: "Recombinant Vaccines"
+        desc: "Recombinant vaccines - Types"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71b7bbaf6c88417f80d06470af4892c3.mp4"
+    - custom:
+        title: "Gene therapy"
+        desc: "Gene therapy - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6427a8c0-0156-11ee-a274-17c521ebc81c.mp4"
+    - custom:
+        title: "Stem Cell Therapy"
+        desc: "Stem Cell Therapy - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11baabd0-76e8-11ed-99aa-0570597ab53e.mp4"
+    - custom:
+        title: "Molecular Diagnostics - ELISA"
+        desc: "Early diagnosis methods of disease"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11e19f50-76e9-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "ELISA"
+        desc: "ELISA procedure"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d918e240-3aab-11ef-b829-0f0c8d92cb70.mp4"
+    - custom:
+        title: "Polymerase Chain Reaction - Part 1"
+        desc: "polymeraase chain reaction - introduction / steps"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0dbaa690-9bb7-11ed-9bc3-e79344c518f0.mp4"
+    - custom:
+        title: "POLYMERASE CHAIN REACTION (PCR)"
+        desc: "polymeraase chain reaction - introduction / steps"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/07864190-2189-11ef-9f47-e1b5c491dfc1.mp4"
+    - custom:
+        title: "Polymerase Chain Reaction - Part 2"
+        desc: "RT - PCR"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82defc20-aea2-11ed-a3fa-09bfc8cdd7a2.mp4"
+    - custom:
+        title: "Transgenic Animals"
+        desc: "Transgenic Animals - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/903d7cd0-b3d8-11ed-8c87-a1aa075b9a2e.mp4"
+    - custom:
+        title: "Transgenic Animals"
+        desc: "Transgenic Animals - Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf318a1a-c960-4515-9a0a-a93441ba87ea.mp4"
+    - custom:
+        title: "Biological products and their uses"
+        desc: "Biological products and their uses"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/afbe62fb-cb09-4ba5-b22d-9c46ca768ead.mp4"
+    - custom:
+        title: "Animal Cloning"
+        desc: "Animal cloning - procedure"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9b396680-b1e9-11ed-907e-67b84ab874e7.mp4"
+    - custom:
+        title: "Ethical issues"
+        desc: "Ethical issues"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659bb2-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Regulations in Biotechnology"
+        desc: "Regulations in Biotechnology"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ec1280c-4400-4a1f-8dfc-ea2951dbe77e.mp4"
+    - custom:
+        title: "Possible threats of Genetically modified organisms"
+        desc: "Possible threats of Genetically modified organisms"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3ba-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Biosafety guidelines."
+        desc: "Biosafety guidelines"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c39f-1405-11f0-abbe-93d158bec7a9.mp4"
     - youtube: 5ffl-0OYVQU
     - youtube: nEevNMyMg3Y
     - youtube: a5jmdh9AnS4

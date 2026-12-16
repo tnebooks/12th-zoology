@@ -8,6 +8,38 @@ categories:
 summary: "வீட்டு உணவுகள், தொழிற்சாலை உயிர் எதிர்பொருட்கள் மற்றும் நொதித்தல் பானங்கள், கழிவு நீர் சுத்திகரிப்பு, நுண்ணுயிரி எரிபொருள் மின்கலம், உயிர்வாயு உற்பத்தி மற்றும் உயிரியத்தீர்வில் நுண்ணுயிரிகளின் பயன்களை எடுத்துரைக்கிறது."
 references:
   videos:
+    - custom:
+        title: "வீட்டு பயன்பாட்டு பொருட்களில் நுண்ணுயிரிகள்"
+        desc: "வீட்டு பயன்பாட்டு பொருட்களில் நுண்ணுயிரிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573fe-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "வீட்டுப் பயன்பாட்டுப் பொருட்களில் நுண்ணுயிரிகள்"
+        desc: "வீட்டு பயன்பாட்டு பொருட்களில் நுண்ணுயிரிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f7b570e9-3eee-4748-9a04-49f783c0f699.mp4"
+    - custom:
+        title: "ஒற்றை செல் புரதம்"
+        desc: "ஒற்றை செல் புரதம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ec265b6-adea-400b-a144-79fecf01c121.mp4"
+    - custom:
+        title: "தொழிற்கூடங்களின் உற்பத்திப் பொருட்களில் நுண்ணுயிரிகள்"
+        desc: "தொழிற்கூடங்களின் உற்பத்திப் பொருட்களில் நுண்ணுயிரிகள் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/163167b0-d648-11ee-b351-b7a062f44129.mp4"
+    - custom:
+        title: "நொதிக்க வைக்கப்பட்ட பானங்கள்"
+        desc: "நொதிக்க வைக்கப்பட்ட பானங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dcbb0264-fd1e-448a-9809-4237d1b9658b.mp4"
+    - custom:
+        title: "கழிவு நீர் சுத்திகரிப்பு மற்றும் ஆற்றல் உற்பத்தியில் நுண்ணுயிரிகள்"
+        desc: "கழிவு நீர் சுத்திகரிப்பு மற்றும் ஆற்றல் உற்பத்தியில் நுண்ணுயிரிகள் - அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/687e432b-ff30-4083-9dd7-0a3047c6d9d9.mp4"
+    - custom:
+        title: "உயிர் வாயு  உற்பத்தியில் நுண்ணுயிரிகள்"
+        desc: "உயிர் வாயு (சாண எரிவாயு) உற்பத்தியில் நுண்ணுயிரிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b17957a-1cf8-45de-95b8-1fc498b6fd01.mp4"
+    - custom:
+        title: "உயிரியத்தீர்வு - பகுதி 1"
+        desc: "உயிரியத்தீர்வு அறிமுகம்(Bioremediation)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ae050839-ab15-47d3-93fc-44e6c201912e.mp4"
     - youtube: rA0O3DhTGQs
     - youtube: 5mhfvNpLgmo
     - youtube: 47WKmts1X5o

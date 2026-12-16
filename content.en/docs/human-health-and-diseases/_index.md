@@ -8,6 +8,58 @@ categories:
 summary: "Details common bacterial, viral, fungal, protozoan, and helminthic human diseases, personal and public hygiene, adolescent drug and alcohol abuse, mental health, and lifestyle disorders."
 references:
   videos:
+    - custom:
+        title: "Common diseases in human beings- Part 1"
+        desc: "human health  introduction and importance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6532e65-fd26-4c58-ad5e-928f40c7460a.mp4"
+    - custom:
+        title: "Bacterial diseases - I"
+        desc: "Bacterial diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d30-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Bacterial diseases - II"
+        desc: "Bacterial diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d33-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Viral diseases - I"
+        desc: "Viral diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Viral diseases - II"
+        desc: "Viral diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742e-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Amoebiasis"
+        desc: "amoebiasis african sleeping sickness kala azar"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Malaria"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f5-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Life cycle of Plasmodium in human"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f8-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Life cycle of Plasmodium mosquito"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573fb-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Symptoms of Malaria"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657416-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Prevention of malaria"
+        desc: "Prevention"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740a-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Adolescence- Drug And Alcohol Abuse"
+        desc: "drug abuse explanation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dffee650-06bb-11ef-82b9-11d5214de659.mp4"
+    - custom:
+        title: "Effects of drugs and alcohol"
+        desc: "Effects of drugs and alcohol"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14c40760-5949-11ee-9dae-1b397e13f725.mp4"
     - youtube: LtnfXK19N7s
     - youtube: i-a5TOnMyoc
     - youtube: gPSdw2_syzQ

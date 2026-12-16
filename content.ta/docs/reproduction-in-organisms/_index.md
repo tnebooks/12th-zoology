@@ -9,6 +9,34 @@ categories:
 summary: "உயிரிகளின் பாலிலி இனப்பெருக்க முறைகள் (பிளவுறுதல், அரும்புதல், துண்டாதல், இழப்பு மீட்டல்) மற்றும் பாலினப்பெருக்கம், வாழ்க்கைச் சுழற்சி நிலைகள், கன்னி இனப்பெருக்கம் ஆகியவற்றை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "பாலிலி இனப்பெருக்கம் - பகுதி 1"
+        desc: "பாலிலி இனப்பெருக்கம்நடை பெரும் முறைகள், ஒற்றை பெற்றோர் ."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63c1cf30-fe2e-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "பாலிலி இனப்பெருக்கம் - பகுதி 2"
+        desc: "ஸ்போர்கள் உருவாக்கம்."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27cfcae0-ff96-11ed-8075-3f107145212c.mp4"
+    - custom:
+        title: "பாலினப்பெருக்கம் - பகுதி 1"
+        desc: "சுய கருவுறுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f12d7c0-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "பாலினப்பெருக்கம்"
+        desc: "சுய கருவுறுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657413-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "பாலினப்பெருக்கம் - பகுதி 2"
+        desc: "முழுசேர்க்கை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8503a500-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "வாழ்க்கைச் சுழற்சியின் நிலைகள்"
+        desc: "பருவகால இனச்சேர்க்கையாளர்கள்’‘தொடர்ச்சியானஇனச்சேர்க்கையாளர்கள்’"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657407-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "கன்னி இனப்பெருக்கம் (Parthenogenesis)"
+        desc: "இளம் உயிரிநிலை’‘இனப்பெருக்க நிலை’முதுமை நிலை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657404-0a3c-11f0-b0e0-e5021b5adc02.mp4"
     - youtube: GfQ52_SVf5s
     - youtube: 2S9RlFtdqao
     - youtube: J1GMsLL0kiA

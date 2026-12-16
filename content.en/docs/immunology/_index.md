@@ -6,6 +6,82 @@ categories:
 summary: "Explains innate and acquired immunity, lymphoid organs, antigens, antibodies and their interactions, vaccines and immunization, hypersensitivity, immunodeficiency, autoimmune diseases, and tumour immunology."
 references:
   videos:
+    - custom:
+        title: "Basic concepts of Immunology"
+        desc: "Immunity Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b424e840-fb39-11ef-a32d-4f3e22c6dd61.mp4"
+    - custom:
+        title: "Innate & Acquired Immunity"
+        desc: "Types of Innate immunity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e348180-62c4-11ee-a538-b3508c26d039.mp4"
+    - custom:
+        title: "Primary and Secondary Immune Response"
+        desc: "Primary immune response"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbf7d2c0-7ee9-11ee-b52b-f516ea22afbb.mp4"
+    - custom:
+        title: "Primary Lymphoid Organs"
+        desc: "Types of lymphoid organs"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d6c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Secondary Lymphoid Organs"
+        desc: "Lymph node"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657410-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Cells of the immune system"
+        desc: "Types of immune cells"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d42-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Antigens"
+        desc: "Immunogens"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/86ba6350-e2c9-11ee-b208-53ce62b747c9.mp4"
+    - custom:
+        title: "Antibodies"
+        desc: "Structure of Immunoglobulin"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/23359640-1c5f-11ef-8914-b1834e4a5385.mp4"
+    - custom:
+        title: "Antigen and antibody interaction"
+        desc: "Binding force of antigen - antibody reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d66-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Antigen and antibody interaction - Part 1"
+        desc: "Binding force of antigen - antibody reaction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6dc35a4e-dfea-4df0-8fc0-5e6f54a73040.mp4"
+    - custom:
+        title: "Vaccines"
+        desc: "History of Vaccines"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657428-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Vaccines and its types"
+        desc: "types of vaccines"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4ed25f9-f510-44c0-9773-e056a700ffca.mp4"
+    - custom:
+        title: "Vaccination and Immunization"
+        desc: "Vaccination and immunization"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53a8eb4f-98de-47d4-9130-dd7652ea9c23.mp4"
+    - custom:
+        title: "Hypersensitivity"
+        desc: "Hypersensitivity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/80bb1661-ede7-4544-ae1b-1fbc5a8e9adf.mp4"
+    - custom:
+        title: "Hypersensitivity Part 1"
+        desc: "Hypersensitivity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb796957-48d7-44f8-8e91-dcab22f773c5.mp4"
+    - custom:
+        title: "Immunodeficiency diseases"
+        desc: "AIDS"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d63-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Structure of HIV"
+        desc: "Structure of HIV"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/617135ca-447a-4ac1-a9bf-4d6e52aae152.mp4"
+    - custom:
+        title: "Autoimmune Diseases"
+        desc: "Autoimmune diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d32fa60-c692-11ee-a861-6d35fc1c2c1f.mp4"
+    - custom:
+        title: "Tumour Immunology"
+        desc: "Immunotherapy of cancer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a95b8ff0-e789-11ee-90a6-1da8db9eb618.mp4"
     - youtube: FH2A95ooEVQ
     - youtube: 93hRH72nH90
     - youtube: pwKPa7W8Rso

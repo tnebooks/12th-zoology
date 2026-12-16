@@ -8,6 +8,82 @@ categories:
 summary: "மருத்துவ உயிரி தொழில்நுட்பம் (மறுசேர்க்கை இன்சுலின், தடுப்பு மருந்துகள்), மரபணு மற்றும் மூலச்செல் சிகிச்சை, மூலக்கூறு நோயறிதல் (PCR, ELISA), மரபணு மாற்றப்பட்ட விலங்குகள், நகலாக்கம், அறம் சார்ந்த பிரச்சினைகள் மற்றும் உயிரிய பாதுகாப்பை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "முன்னுரை மற்றும் மறுசேர்க்கை மனித இன்சுலின்"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6a611ccde80b440cbd81e5e2fe56161f.mp4"
+    - custom:
+        title: "Applications of Biotechnology -Introduction & Recombinant Human insulin"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732830_V2_1080.mp4"
+    - custom:
+        title: "மனித ஆல்பா லேக்டால்புமின் மற்றும் இன்டர்ஃபெரான்"
+        desc: "மனித ஆல்பா லாக்டால்புமின்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/370d5320-e789-11ee-8495-43af7ebee707.mp4"
+    - custom:
+        title: "மறுசேர்க்கைத் தடுப்பூசிகள்"
+        desc: "மறுசேர்க்கைத் தடுப்பூசி வகைகள் (Attenuated recombinant vaccines)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71b7bbaf6c88417f80d06470af4892c3.mp4"
+    - custom:
+        title: "Recombinant Vaccines"
+        desc: "மறுசேர்க்கைத் தடுப்பூசி வகைகள் (Attenuated recombinant vaccines)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912732836_V1_1080.mp4"
+    - custom:
+        title: "மரபணு சிகிச்சை"
+        desc: "மரபணு சிகிச்சை அறிமுகம்(Gene therapy)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6427a8c0-0156-11ee-a274-17c521ebc81c.mp4"
+    - custom:
+        title: "தண்டு செல் சிகிச்சை"
+        desc: "தண்டு செல் சிகிச்சைஅறிமுகம் (Stem Cell Therapy)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11baabd0-76e8-11ed-99aa-0570597ab53e.mp4"
+    - custom:
+        title: "மூலக்கூறு அளவில் நோய் கண்டறிதல் - நொதி சார்ந்த நோய்த்தடைப் பொருள் உறிஞ்சுகை மதிப்பீடு"
+        desc: "முற்காலத்தில்நோய் கண்டறிதல் முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/11e19f50-76e9-11ed-bc3e-cd8b1117f6de.mp4"
+    - custom:
+        title: "எலைசா"
+        desc: "எலைசா செயல்முறை விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d918e240-3aab-11ef-b829-0f0c8d92cb70.mp4"
+    - custom:
+        title: "பாலிமரேஸ் சங்கிலி வினை - பகுதி 1"
+        desc: "பாலிமரேஸ் சங்கிலி விணை அறிமுகம்  / படிநிலைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0dbaa690-9bb7-11ed-9bc3-e79344c518f0.mp4"
+    - custom:
+        title: "பாலிமரேஸ் சங்கிலி வினை"
+        desc: "பாலிமரேஸ் சங்கிலி விணை அறிமுகம்  / படிநிலைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/07864190-2189-11ef-9f47-e1b5c491dfc1.mp4"
+    - custom:
+        title: "பாலிமரேஸ் சங்கிலி வினை - பகுதி 2"
+        desc: "பின்னோக்கு படியெடுத்தல் பாலிமரேஸ் சங்கிலிவினை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/82defc20-aea2-11ed-a3fa-09bfc8cdd7a2.mp4"
+    - custom:
+        title: "மரபணு மாற்றப்பட்ட விலங்குகள்"
+        desc: "மரபணு மாற்றப்பட்ட விலங்குகள் அறிமுகம்  (Transgenic Animals)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/903d7cd0-b3d8-11ed-8c87-a1aa075b9a2e.mp4"
+    - custom:
+        title: "ட்ரான்ஸ்ஜெனிக் விலங்குகள்"
+        desc: "மரபணு மாற்றப்பட்ட விலங்குகள் அறிமுகம்  (Transgenic Animals)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf318a1a-c960-4515-9a0a-a93441ba87ea.mp4"
+    - custom:
+        title: "உயிரிய விளைபொருட்கள் & அவற்றின் பயன்கள்"
+        desc: "உயிரிய விளைபொருட்கள் மற்றும் அவற்றின் பயன்கள் (Biological products and their uses)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/afbe62fb-cb09-4ba5-b22d-9c46ca768ead.mp4"
+    - custom:
+        title: "விலங்கு நகலாக்கம்"
+        desc: "விலங்கு நகலாக்கம் அறிமுகம் செயல்முறைகள் (Animal cloning)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9b396680-b1e9-11ed-907e-67b84ab874e7.mp4"
+    - custom:
+        title: "அறம் சார்ந்த பிரச்சனைகள்"
+        desc: "அறம் சார்ந்த பிரச்சனைகள் (Ethical issues)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b659bb2-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "உயிரி தொழில்நுட்பத்தில் உள்ள ஒழுங்குமுறைகள்"
+        desc: "உயிரிய தொழில்நுட்பவியலின் நெறிமுறைகள் (Regulations in Biotechnology)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ec1280c-4400-4a1f-8dfc-ea2951dbe77e.mp4"
+    - custom:
+        title: "உயிரிய பாதுகாப்பு வழிமுறைகள் (Biosafety guidelines)"
+        desc: "உயிரிய பாதுகாப்பு வழிமுறைகள்அறிமுகம் (Biosafety guidelines)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c39f-1405-11f0-abbe-93d158bec7a9.mp4"
     - youtube: 5ffl-0OYVQU
     - youtube: nEevNMyMg3Y
     - youtube: a5jmdh9AnS4

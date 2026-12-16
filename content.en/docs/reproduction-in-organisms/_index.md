@@ -9,6 +9,34 @@ categories:
 summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
 references:
   videos:
+    - custom:
+        title: "Asexual reproduction - Part 1"
+        desc: "methods of asexual reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63c1cf30-fe2e-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Asexual reproduction - Part 2"
+        desc: "spore formation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27cfcae0-ff96-11ed-8075-3f107145212c.mp4"
+    - custom:
+        title: "Sexual reproduction - Part 1"
+        desc: "Autogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f12d7c0-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Sexual reproduction"
+        desc: "Autogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657413-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Sexual reproduction - Part 2"
+        desc: "Paedogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8503a500-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Phases of life cycle"
+        desc: "seasonal breederscontinous breeders"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657407-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "parthenogensis"
+        desc: "arhenotokythelotokyamphitoky"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657404-0a3c-11f0-b0e0-e5021b5adc02.mp4"
     - youtube: GfQ52_SVf5s
     - youtube: 2S9RlFtdqao
     - youtube: J1GMsLL0kiA

@@ -8,6 +8,38 @@ categories:
 summary: "Highlights beneficial roles of microbes in household foods, industrial antibiotics, beverages and bioactive molecules, sewage treatment, microbial fuel cells, biogas production, and bioremediation."
 references:
   videos:
+    - custom:
+        title: "Microbes in Household products"
+        desc: "Microbes in Household products"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573fe-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Microbes in household products"
+        desc: "Microbes in Household products"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f7b570e9-3eee-4748-9a04-49f783c0f699.mp4"
+    - custom:
+        title: "Single cell protein"
+        desc: "Single cell protein"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ec265b6-adea-400b-a144-79fecf01c121.mp4"
+    - custom:
+        title: "Microbes in Industrial Products"
+        desc: "Microbes in industrial products  - introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/163167b0-d648-11ee-b351-b7a062f44129.mp4"
+    - custom:
+        title: "Fermented Beverages"
+        desc: "Fermentted beverages"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dcbb0264-fd1e-448a-9809-4237d1b9658b.mp4"
+    - custom:
+        title: "Microbes in sewage treatment and energy generation"
+        desc: "Microbes in sewage treatment and energy generation - introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/687e432b-ff30-4083-9dd7-0a3047c6d9d9.mp4"
+    - custom:
+        title: "Microbes in the production of biogas"
+        desc: "Microbes in the production of biogas"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b17957a-1cf8-45de-95b8-1fc498b6fd01.mp4"
+    - custom:
+        title: "Bioremediation - Part 1"
+        desc: "Bioremediation - introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ae050839-ab15-47d3-93fc-44e6c201912e.mp4"
     - youtube: rA0O3DhTGQs
     - youtube: 5mhfvNpLgmo
     - youtube: 47WKmts1X5o

@@ -6,6 +6,38 @@ categories:
 summary: "Covers biodiversity levels and patterns, India's biogeographical regions, threats and causes of biodiversity loss, IUCN Red List categories, in-situ and ex-situ conservation, habitat restoration, and the Biodiversity Act."
 references:
   videos:
+    - custom:
+        title: "Levels of Biodiversity"
+        desc: "Genetic diversity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8a85bd30-00b0-11f0-a319-fd9443d41dd3.mp4"
+    - custom:
+        title: "IMPORTANCE OF BIODIVERSITY"
+        desc: "Rivet popper hypothesis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f2d4f44-4f73-44f4-83a0-034ab2ecd415.mp4"
+    - custom:
+        title: "Biogeographical regions - part 1"
+        desc: "Trans Himalayaand Himalayas reions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/203963d1-acf1-4efb-ab63-342a4dfa9224.mp4"
+    - custom:
+        title: "Biogeographical regions - part 2"
+        desc: "Indian desert and semi-arid zones"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/45d81785-4321-4d90-97c1-d4041a527c4a.mp4"
+    - custom:
+        title: "Causes of Biodiversity Loss part 2"
+        desc: "Gangetic Plains and North-East India"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/33f22e50-8ed2-11ee-8f7d-81f7d6faecae.mp4"
+    - custom:
+        title: "Causes of Biodiversity Loss Part 1"
+        desc: "Gangetic Plains and North-East India"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0ed88f0-e377-11ee-9a87-135f42d12877.mp4"
+    - custom:
+        title: "Threats to Biodiversity part 1"
+        desc: "Threats to biodiversity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f5519ab-1f5b-4718-850d-3b040773beb6.mp4"
+    - custom:
+        title: "Threats to Biodiversity part 2"
+        desc: "Threats to biodiversity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/76a2fc2e-3e22-4e65-b026-40ba74d30dc4.mp4"
     - youtube: iUG4uCWvAVI
     - youtube: 0-PE3ve3w2w
     - youtube: vCkDxD0DV0Q

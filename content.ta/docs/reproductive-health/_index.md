@@ -9,6 +9,34 @@ categories:
 summary: "இனப்பெருக்க நலன் உத்திகள், கருத்தடை மற்றும் பிறப்புக் கட்டுப்பாடு, பனிக்குடத் துளைப்புத் தடை, மருத்துவ ரீதியான கருக்கலைப்பு (MTP), பால்வினை நோய்கள், மலட்டுத்தன்மை மற்றும் இனப்பெருக்கத் துணைத் தொழில்நுட்பங்களை (ART) ஆராய்கிறது."
 references:
   videos:
+    - custom:
+        title: "பனிக்குடத் துளைப்பு (ஆம்னியோசென்டெசிஸ்) மற்றும் அதன் சட்டபூர்வமான தடை"
+        desc: "பனிக்குடத் துளைப்பு (ஆம்னியோசென்டெசிஸ்) மற்றும் அதன் சட்டபூர்வமான தடை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ff34220-1279-11ee-add1-bf1e8ceecd13.mp4"
+    - custom:
+        title: "மக்கள் தொகைப் பெருக்கம் மற்றும் பிறப்புக் கட்டுப்பாடு"
+        desc: "கருத்தடை முறைகள் (Birth control methods)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4bdf3c00-f8ba-11ed-873f-0b54570e8351.mp4"
+    - custom:
+        title: "பால்வினை நோய்கள்"
+        desc: "பால்வினை நோய்கள் (Sexually transmitted diseases STD)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6c21510-2bba-11ee-89b6-d33229418940.mp4"
+    - custom:
+        title: "இனப்பெருக்க துணை தொழில் நுட்பங்கள் - பகுதி 2"
+        desc: "உடல்வெளிக் கருவுறுதல் (IVF) அல்லது சோதனைக்குழாய் குழந்தை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/141ff650-e82f-11ee-a3c5-eb2a5c7e16f4.mp4"
+    - custom:
+        title: "இனப்பெருக்க துணை தொழில் நுட்பங்கள் - பகுதி 1"
+        desc: "உடல்வெளிக் கருவுறுதல் (IVF) அல்லது சோதனைக்குழாய் குழந்தை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6935330-071b-11ef-af1b-07906627d720.mp4"
+    - custom:
+        title: "மீயொலி வரியோட்டம் மற்றும் பனிக்குடத் துளைப்பு"
+        desc: "மீயொலி வரியோட்டம் (Ultrasound scanning)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a67af9e0-2bbb-11ee-b10d-5b0f0414ba3d.mp4"
+    - custom:
+        title: "கோரியான் நுண் நீட்சி மாதிரி ஆய்வு மற்றும் கரு கண்காணிப்புக் கருவி"
+        desc: "கோரியான் நுண் நீட்சி மாதிரி ஆய்வு (Chorionic Villus Sampling –CVS)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a180c480-021a-11ee-b1d2-c7d70c8947a0.mp4"
     - youtube: itXwmj9xW_Y
     - youtube: MAY1v_sRTIk
     - youtube: x357u5zfs1E

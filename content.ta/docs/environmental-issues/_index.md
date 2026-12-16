@@ -6,6 +6,66 @@ categories:
 summary: "காற்று, நீர் மற்றும் ஒலி மாசுபாடு, வேளாண் வேதிப்பொருட்கள், உயிரிய உருப்பெருக்கம், மிகை உணவூட்டம், இயற்கை வேளாண்மை, திடக்கழிவு மேலாண்மை (4R) மற்றும் சூழல் சுகாதாரக் கழிவறைகளை (EcoSan) விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "காற்று மாசுபாடு- மூலாதாரங்கள் மற்றும் விளைவுகள்"
+        desc: "காற்று மாசுபடுத்திகள் வகைகள் மற்றும்   மூலாத்காரங்கள் -இயற்கை, பரப்பு, நிலையான, போக்குவரத்து"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2aadad60-000f-11f0-a525-e511cf6553d7.mp4"
+    - custom:
+        title: "காற்று மாசுபாட்டினை கட்டுப்படுத்துதல்"
+        desc: "காற்று சட்டம் போக்குவரத்து உமிழவின் தரம், பசுமை அமர்வு, தூய்மை இந்தியா"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f11bc0d0-0010-11f0-84fe-81bb0d64730f.mp4"
+    - custom:
+        title: "நீர் மாசுபாடு"
+        desc: "மூலாத்காரங்கள் - மைய, மையமற்ற, கசிவுகள்,  சிந்துதல், நகராட்சி, தொழிற்சாலை மற்றும் வேளாண்மை கழிவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c0f3da3b-cf6f-4b6e-ac3c-95f8c07d3a07.mp4"
+    - custom:
+        title: "ஒலி மாசுபாடு"
+        desc: "மூலாத்காரங்கள், விளைவுகள், கட்டுப்பாடு, சட்டப் பாதுகாப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4844f519-9f1d-4c89-b900-994047d99db7.mp4"
+    - custom:
+        title: "உயிரிய உருப்பெருக்கம்"
+        desc: "DDT யின் உயிரிய உருப்பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2be62e94-e1f4-48bb-aa42-92c6f806134c.mp4"
+    - custom:
+        title: "உயிரிய உருப்பெருக்கம்"
+        desc: "DDT யின் உயிரிய உருப்பெருக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0276d7c8-0300-48e9-94bc-644fbfb6bc51.mp4"
+    - custom:
+        title: "மிகை உணவூட்டம்"
+        desc: "குறை, மிகை, துரித மிகை உணவூட்டம் வுநீர் சுத்திகரிப்பு - முதல் நிலை சுத்திகரிப்ப"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ba3f8848-8e5b-4ea0-ac13-93b388939016.mp4"
+    - custom:
+        title: "திடக்கழிவு மேலாண்மை - பகுதி 1"
+        desc: "திடக் கழிவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e6ab3f4-3317-47b9-bb26-dd1b46b1f2cb.mp4"
+    - custom:
+        title: "திடக்கழிவு மேலாண்மை - பகுதி 2"
+        desc: "குடியிருப்பு, தொழிட்சாலை, வணிகம், நிறுவனங்கள், கட்டுமானம், வேளாண்மை, உயிரி மருத்துவம், மின்னணுக் கழிவுகள்   மேலாண்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2bacdd58-c4b9-4bcc-8571-8f82be36b0f5.mp4"
+    - custom:
+        title: "கதிரியக்க கழிவுகள்"
+        desc: "கதிரியக்கக் கழிவுகளை அகற்றும் முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8adbcb4f-d4c5-4eea-a561-f88e95f09c22.mp4"
+    - custom:
+        title: "கதிரியக்க கழிவுகள் கட்டுப்பாடு மற்றும் மேலாண்மை"
+        desc: "கதிரியக்கக் கழிவுகளை அகற்றும் முறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5a59fbdf-76fa-40ba-831c-90a29ea4c3a6.mp4"
+    - custom:
+        title: "மருத்துவக் கழிவு"
+        desc: "கழிவகற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf654b4a-b13f-4a41-b932-ba11e799338a.mp4"
+    - custom:
+        title: "மின்னணுக் கழிவுகள்"
+        desc: "CRT, Pb, Hg, Co, PCB"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8125886-58d1-469b-92af-c6fd854c73df.mp4"
+    - custom:
+        title: "நெகிழிக் கழிவு – தீர்வுகள்"
+        desc: "4R"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99193a1d-5a18-4ced-b568-6952cde8baa9.mp4"
+    - custom:
+        title: "சூழல் சுகாதாரக் கழிவறைகள்"
+        desc: "உலர் மட்கு கழிவறைகள், மறு சுழற்சி, ஊட்டச்சத்து  மீட்டல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/85232bb2-00b2-4f49-a2fb-9a83dd08d4d9.mp4"
     - youtube: MrAEcdV2IcA
     - youtube: 2tCnjSzl868
     - youtube: aHJPBG3NiPQ

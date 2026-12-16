@@ -8,6 +8,110 @@ categories:
 summary: "உயிரினங்கள் மற்றும் உயிரற்ற சுற்றுச்சூழல் காரணிகள், வாழிடங்கள், உயிர்த்தொகைகள், தகவமைப்புகள், இனக்கூட்ட இயல்புகள், வளர்ச்சி மாதிரிகள் மற்றும் இனக்கூட்ட இடைவினைகளை ஆராய்கிறது."
 references:
   videos:
+    - custom:
+        title: "உயிரினங்கள் மற்றும் அவற்றின் சுற்றுச்சூழல்"
+        desc: "சூழியலியல்  மற்றும் சுற்றுப்புறம் வேறுபாடு. உயிருள்ளவை மற்றும் உயிற்றவை தொடர்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9cd81296-8ca6-4bc0-8d3f-93150a41bb1b.mp4"
+    - custom:
+        title: "ஒளி"
+        desc: "ஒளியின் தரம்,செறிவு, கால அளவு ஒளியின் தாக்கம் குகை வாழ் விலங்கின் ஒளி அவசியம் ஊடு வளர்ச்சித் தடை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04d5b461-9233-476a-9dfc-b1163ad16b16.mp4"
+    - custom:
+        title: "மண்"
+        desc: "மண்கோளம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d0ef873a-80a1-4e08-96ac-6ebed7d47b85.mp4"
+    - custom:
+        title: "காற்று"
+        desc: "காற்று கோரியோலிஸ் விளைவு அனிமோ மீட்டர்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12e84e78-73e9-496d-a5a8-ef42a6c7d056.mp4"
+    - custom:
+        title: "ஈரப்பதம்"
+        desc: "ஈரப்பதம் ஈரப்பதம் முழுமையான ஒப்புமை ஈரப்பதம் ஹைக்ரோ மீட்டர் முழுமையான * ஒப்புமை ஈரப்பதம் வேறுபாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04485a8b-7810-4b9d-95e4-08d776fd5ebf.mp4"
+    - custom:
+        title: "உயிர்த்தொகை"
+        desc: "உயிர்தொகை உயிர்தொகை * வாழிடம்  வேறுபாடு உயிர்தொகை  பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a6da5d31-5c4c-4a3d-b182-d66112e08d15.mp4"
+    - custom:
+        title: "நிலம் சார்ந்த உயிர்த்தொகை"
+        desc: "நீர் உயிர்தொகை நீர் உயிர்தொகை  வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6f95d563-19c4-4db4-be93-851933554f4b.mp4"
+    - custom:
+        title: "நீர் உயிர்த்தொகை"
+        desc: "நீர் உயிர்தொகை நீர் உயிர்தொகை  வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04504940-a718-4349-9214-10ef1250877a.mp4"
+    - custom:
+        title: "பனிச்சமவெளி உயிர்த்தொகை"
+        desc: "நிலம் சார்ந்த உயிர்தொகை முதன்மை சிற்றினங்கள்  அடையாளம் காட்டும் சிற்றினங்கள்பூமியில் உள்ள உயிர்த்தொகை வகைகள் பனிச்சமவெளி - மரங்களற்ற சமவெளி பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36d27e09-2066-408a-87e3-7bca644efbaf.mp4"
+    - custom:
+        title: "பசுமை மாறா ஊசியிலைக் காடுகள் (டைகா உயிர்த்தொகை)"
+        desc: "பசுமை மாறா ஊசியிலைகாடுகள்  பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/257e0457-3267-41ef-8b9f-009a7d207de4.mp4"
+    - custom:
+        title: "புல்வெளி உயிர்த்தொகை"
+        desc: "புல்வெளி  உயிர்த்தொகைபண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/800b7768-4a7f-441f-b060-6d59edecc41b.mp4"
+    - custom:
+        title: "உயர்மலைச் சாரல் உயிர்த்தொகை"
+        desc: "உயர்மலைச் சாரல் உயிர்த்தொகை (Alpine Biome)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a6429f7-c62e-4635-acbf-90e5f3e506a1.mp4"
+    - custom:
+        title: "வன  உயிர்த்தொகை"
+        desc: "வன  உயிர்த்தொகை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/25140696-b206-432b-9b5d-37f60f39b9e0.mp4"
+    - custom:
+        title: "பாலைவன உயிர்த் தொகுதிகள்"
+        desc: "விலங்குகளின் துலங்கல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/466cf22d-ed17-425c-965e-7dd1bb98f8ab.mp4"
+    - custom:
+        title: "உயிரற்ற காரணிகளுக்கான துலங்கல்கள்"
+        desc: "ஒழுங்கமைவு (Regulate)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/784c64f0-eb69-11ee-928e-39067dbca558.mp4"
+    - custom:
+        title: "தகவமைப்புகள்"
+        desc: "உடல் அமைப்பு சார்ந்த தகவமைப்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27aa0770-e374-11ee-ac55-6d4790f2187c.mp4"
+    - custom:
+        title: "உடற் செயலியல் தகவமைப்புகள்"
+        desc: "நீரில் வாழும் விலங்குகளின் தகவமைப்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/06bc7311-bd7c-455d-9621-d7cf720ba309.mp4"
+    - custom:
+        title: "நீரில் வாழ் & நிலவாழ் விலங்குகளின் தகவமைப்புகள்"
+        desc: "நீரில் வாழும் விலங்குகளின் தகவமைப்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3d2d8bc-eb41-4ce9-b658-7fab0a7df1cd.mp4"
+    - custom:
+        title: "இனக்கூட்டம்"
+        desc: "r மற்றும் k தேர்வு மற்றும்  ஒப்பிடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb26dd34-b43b-4d5c-abde-c6bd1dd83de2.mp4"
+    - custom:
+        title: "இனக்கூட்டத்தின் இயல்புகள்"
+        desc: "எண்ணிக்கை அடர்த்தி உயிர் திரள் அடர்த்தி - உள்ளேற்றம் வெளியேற்றம் அனாட்ராமஸ் கட்டாட்ராமஸ் குடிபெயர்ச்சி வெளியேற்றம் இனப்பெருக்க முந்தைய வயது பரவல் இனப்பெருக்க பிந்தைய வயது பரவல் அடர்த்தி சார்ந்து அடர்த்தி சாராதது"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2537865-b650-4f08-bd88-1a6e32c5ee02.mp4"
+    - custom:
+        title: "இனக்கூட்டத்தின் இயல்புகள் - பகுதி 1"
+        desc: "எண்ணிக்கை அடர்த்தி உயிர் திரள் அடர்த்தி - உள்ளேற்றம் வெளியேற்றம் அனாட்ராமஸ் கட்டாட்ராமஸ் குடிபெயர்ச்சி வெளியேற்றம் இனப்பெருக்க முந்தைய வயது பரவல் இனப்பெருக்க பிந்தைய வயது பரவல் அடர்த்தி சார்ந்து அடர்த்தி சாராதது"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb588c9c-ec27-4fa6-9fc0-ab5e724065c2.mp4"
+    - custom:
+        title: "இனக்கூட்டத்தின் இயல்புகள் - பகுதி 2"
+        desc: "இனக்கூட்டப் பரவல் (Population dispersion)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2110970d-f2fd-495f-b609-4d1585d1c32c.mp4"
+    - custom:
+        title: "வளர்ச்சி மாதிரிகள் / வளைவுகள்"
+        desc: "‘J’ வடிவிலான வளர்ச்சி வடிவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f4bda1a0-d6e4-11ee-9633-4d19eac4c5e8.mp4"
+    - custom:
+        title: "இனக்கூட்டச் சார்பு பகுதி 1"
+        desc: "நடுநிலை சார்பு - விளக்கம் மற்றும் உதாரணம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7aeb256b-812e-469f-8367-1496c126db51.mp4"
+    - custom:
+        title: "இனக்கூட்டச் சார்பு பகுதி 2"
+        desc: "உதவிபெறும் வாழ்க்கை  (+, 0) (Commensatism) - விளக்கம் மற்றும் உதாரணம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccc91627-373a-4992-a744-2727e2989345.mp4"
+    - custom:
+        title: "இனக்கூட்டச் சார்பு  பகுதி 3"
+        desc: "ஒட்டுண்ணிவாழ்க்கை (+, -) (Parasitism) - விளக்கம் மற்றும் உதாரணம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6f4bb19a-0db0-4ecd-ada9-b50ec4263b3c.mp4"
     - youtube: jev15KqnaEQ
     - youtube: sNncUyAM9yA
     - youtube: 926BondkZZY

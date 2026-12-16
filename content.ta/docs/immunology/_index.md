@@ -6,6 +6,82 @@ categories:
 summary: "இயல்பு மற்றும் பெறப்பட்ட நோய்த்தடைக்காப்பு, நிணநீரிய உறுப்புகள், ஆன்டிஜென்கள், ஆன்டிபாடிகள், தடுப்பு மருந்துகள் மற்றும் நோய்த்தடுப்பாக்கம், மிகைஉணர்மை, தடைகாப்புக் குறைவு, சுயதடைகாப்பு நோய்கள் மற்றும் கட்டி நோய்த்தடைக்காப்பியலை விளக்குகிறது."
 references:
   videos:
+    - custom:
+        title: "நோய்த்தடைகாப்பியலின் அடிப்படை கோட்பாடுகள்"
+        desc: "நோய்த்தடைகாப்பு  முன்னுரை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b424e840-fb39-11ef-a32d-4f3e22c6dd61.mp4"
+    - custom:
+        title: "இயல்பு & பெறப்பட்ட நோய்த்தடைகாப்பு"
+        desc: "இயல்பு நோய்த்தடைகாப்பு வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e348180-62c4-11ee-a538-b3508c26d039.mp4"
+    - custom:
+        title: "முதல் நிலை மற்றும் இரண்டாம் நிலை தடைக்காப்பு துலங்கல்கள்"
+        desc: "முதல் நிலை தடைக்காப்பு துலங்கல்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbf7d2c0-7ee9-11ee-b52b-f516ea22afbb.mp4"
+    - custom:
+        title: "முதனிலை நிணநீரிய உறுப்புகள்"
+        desc: "நிணநீரிய உறுப்புகள் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d6c-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "இரண்டாம் நிலை நிணநீரிய உறுப்புகள்"
+        desc: "நிணநீர் முடிச்சு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657410-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "நோய்த்தடைக்காப்பு மண்டலத்தின் செல்கள்"
+        desc: "தடைக்காப்பு செல்கள் வகைபாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d42-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "எதிர்ப்பொருள் தூண்டிகள்"
+        desc: "தடைக்காப்பு தூண்டி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/86ba6350-e2c9-11ee-b208-53ce62b747c9.mp4"
+    - custom:
+        title: "எதிர்பொருள்கள்"
+        desc: "இமமியூணோ குளோப் புலின்  அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/23359640-1c5f-11ef-8914-b1834e4a5385.mp4"
+    - custom:
+        title: "ஆண்டிஜென் & ஆண்டிபாடி இடைவினைகள்"
+        desc: "எதிர்ப்பொருள் தூண்டி- எதிர்ப்பொருள் வினையின் இணைப்பு விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d66-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "எதிர்ப்பொருள் தூண்டி மற்றும் எதிர்ப்பொருள் இடைவினைகள் - பகுதி 1"
+        desc: "எதிர்ப்பொருள் தூண்டி- எதிர்ப்பொருள் வினையின் இணைப்பு விசை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6dc35a4e-dfea-4df0-8fc0-5e6f54a73040.mp4"
+    - custom:
+        title: "தடுப்பு மருந்துகள்"
+        desc: "தடுப்பு மருந்துகள் வரலாறு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657428-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "தடுப்பு மருந்து (தடுப்பூசி) மற்றும் அதன் வகைகள்"
+        desc: "தடுப்பு மருந்துகள் வகைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a4ed25f9-f510-44c0-9773-e056a700ffca.mp4"
+    - custom:
+        title: "தடுப்பு மருந்தேற்றம் மற்றும் நோய்த்தடுப்பாக்கம்"
+        desc: "தடுப்பு மருந்தேற்றம் மற்றும் நோய்த்தடுப்பாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53a8eb4f-98de-47d4-9130-dd7652ea9c23.mp4"
+    - custom:
+        title: "மிகை உணர்மை"
+        desc: "மிகைஉணர்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/80bb1661-ede7-4544-ae1b-1fbc5a8e9adf.mp4"
+    - custom:
+        title: "மிகைஉணர்மை  பகுதி 1"
+        desc: "மிகைஉணர்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb796957-48d7-44f8-8e91-dcab22f773c5.mp4"
+    - custom:
+        title: "தடைக்காப்பு குறைவு நோய்"
+        desc: "செயல்திறனற்ற தடைக்காப்பு துலங்கல் (எய்ட்ஸ்)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d63-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "எச்.ஐ.வியின் அமைப்பு"
+        desc: "எச்.ஐ.வியின் அமைப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/617135ca-447a-4ac1-a9bf-4d6e52aae152.mp4"
+    - custom:
+        title: "சுயதடைகாப்பு நோய்கள்"
+        desc: "சுயதடைகாப்பு நோய்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3d32fa60-c692-11ee-a861-6d35fc1c2c1f.mp4"
+    - custom:
+        title: "கட்டி நோய்த்தடைக்காப்பியல்"
+        desc: "புற்றுநோய் தடைக்காப்பு சிகிச்சை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a95b8ff0-e789-11ee-90a6-1da8db9eb618.mp4"
     - youtube: FH2A95ooEVQ
     - youtube: 93hRH72nH90
     - youtube: pwKPa7W8Rso
