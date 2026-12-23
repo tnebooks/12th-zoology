@@ -4,9 +4,154 @@ weight: 6
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 6 content from the Tamil Nadu Class 12 Zoology textbook."
+  - evolution
+summary: "Traces the origin of life, geological time scale, evidences and theories of evolution, natural selection, Hardy-Weinberg equilibrium, human evolution, reproductive isolation, speciation, and extinction."
+references:
+  videos:
+    - custom:
+        title: "What Caused Life's Major Evolutionary Transitions?"
+        desc: "Origin of life – Evolution of life forms"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4fe33190-dd47-11ee-8137-537bdbfc81f8.mp4"
+    - custom:
+        title: "Does the theory of evolution really matter?"
+        desc: "Origin of life – Evolution of life forms"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e949380-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "Geological Time Scale"
+        desc: "Geological era"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bce8-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Geological time scale-Part 1"
+        desc: "Geological era"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/53a3936f-403b-4144-890e-05729cc8b3e8.mp4"
+    - custom:
+        title: "Formation of Protobionts"
+        desc: "Formation of protobionts"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcc1-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Urey Miller Experiment"
+        desc: "Urey and Miller experiments"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0aef8a90-ad7e-11ef-b9e1-67bc7dfd2390.mp4"
+    - custom:
+        title: "Evidences for evolution"
+        desc: "Actual remains"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ac8d540-767a-11ef-84e7-f744781a2ac5.%20Evidences%20for%20Evolution_480"
+    - custom:
+        title: "Evidences from Comparative Anatomy"
+        desc: "Homologous structures"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcdc-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Molecular evidences for Evolution"
+        desc: "Molecular evidences"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/298ae9c0-7a40-11ef-a91d-11edb610e076.%20Molecular%20Evidences%20for%20Evolution_480"
+    - custom:
+        title: "Lamarckism_law"
+        desc: "The theory of use and disuse"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d06-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Darwinism"
+        desc: "Over production (or) prodigality of production"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcca-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Mutation Theory"
+        desc: "Salient features of Mutation Theory"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654cf1-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Modern Synthetic Theory"
+        desc: "Chromosomal mutation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bcf6b1b5-4ebc-4366-b4ee-772a9a6f952c.mp4"
+    - custom:
+        title: "Evolution by Anthropogenic Sources"
+        desc: "Natural Selection (Industrial melanism), Artificial selection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce5-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Adaptive Radiation - Darwin’s Finches"
+        desc: "Adaptive Radiation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcbb-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Adaptive Radiation - Australian Marsupials and North American Placental Mammals"
+        desc: "Darwin’s finches"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/987fbff0-20e7-4b17-903e-d852a247b5f6.mp4"
+    - custom:
+        title: "Natural Selection"
+        desc: "Natural selection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/683219a0-3224-11ef-a59a-fb9dbcc9c760.mp4"
+    - custom:
+        title: "Gene flow"
+        desc: "Gene flow"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/08680c40-b227-11ef-a33c-b39e8f7ac852.mp4"
+    - custom:
+        title: "Genetic Drift"
+        desc: "Genetic drift / Sewall Wright Effect"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bce5-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Hardy - Weinberg Principle"
+        desc: "Hardy - Weinberg Principle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a166d5e0-7734-11ee-a071-c9f3defe643e.mp4"
+    - custom:
+        title: "Origin of man- Human migration and skin colour"
+        desc: "Origin and Evolution of Man"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dcfc1260-73ef-11ef-b23c-59c272a840a3.mp4"
+    - custom:
+        title: "Isolating mechanisms"
+        desc: "Ecological isolation or habitat isolation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce8-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Isolating mechanisms- Part 1"
+        desc: "Ecological isolation or habitat isolation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/17bbb9d5-3b04-4c3d-8286-e06ff85d8c4f.mp4"
+    - custom:
+        title: "Speciation"
+        desc: "Sympatric speciation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/acda1920-5df1-11ee-b58e-23d4c2e7b7e1.mp4"
+    - custom:
+        title: "Extinction of animals"
+        desc: "Species extinction, Mass extinction, Global extinction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ee3dbe40-fffc-11ef-b2b9-4d248a2557cb.mp4"
+    - custom:
+        title: "Extinction of Animals"
+        desc: "Species extinction, Mass extinction, Global extinction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcdf-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - youtube: rMuj2MGeIAc
+    - youtube: qcFMJdiB0w8
+    - youtube: p4X-aJuM_YI
+    - youtube: udZUaNKXbJA
+  links:
+    - "[Natural Selection - PhET Interactive Simulations](https://phet.colorado.edu/en/simulations/natural-selection)"
+    - "[Population Genetics (Hardy-Weinberg Equilibrium) - Biology Simulations](https://www.biologysimulations.com/population-genetics)"
+    - "[Genetic Drift: Bottleneck Effect - Biology Simulations](https://www.biologysimulations.com/genetic-drift-bottleneck-event)"
+    - "[Genetic Drift: Founder Effect - Biology Simulations](https://www.biologysimulations.com/genetic-drift-founder-effect)"
+    - "[Natural Selection & Speciation - Concord Consortium](https://learn.concord.org/resources/383)"
+    - "[Snurfle Islands (Natural Selection & Adaptation) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/EvoClassGames/snurfleislandshtml5page.html)"
+    - "[Phylogenetic Tree Construction (Neighbor-Joining) - Virtual Labs](https://iba-amrt.vlabs.ac.in/exp/nj-tree/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 18: Evolution and the Origin of Species"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/18-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 19: The Evolution of Populations"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/19-introduction"
+    - b3:
+        title: "Biology 2e — Chapter 20: Phylogenies and the History of Life"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/20-introduction"
 ---
 
 # Chapter 6: Evolution

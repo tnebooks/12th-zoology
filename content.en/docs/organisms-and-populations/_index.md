@@ -4,9 +4,144 @@ weight: 11
 tags:
     - mid-term-2
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 11 content from the Tamil Nadu Class 12 Zoology textbook."
+  - organisms-and-populations
+summary: "Examines organisms and abiotic environmental factors, habitats and biomes, physiological and behavioural adaptations, population attributes and growth models, regulation, and ecological population interactions."
+references:
+  videos:
+    - custom:
+        title: "Organism and its environment"
+        desc: "Ecology environmental science differences Biotic and abiotic relationship"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9cd81296-8ca6-4bc0-8d3f-93150a41bb1b.mp4"
+    - custom:
+        title: "Light"
+        desc: "light, indensity, duration, effects of light"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04d5b461-9233-476a-9dfc-b1163ad16b16.mp4"
+    - custom:
+        title: "soil"
+        desc: "Lithosphere"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d0ef873a-80a1-4e08-96ac-6ebed7d47b85.mp4"
+    - custom:
+        title: "Wind"
+        desc: "Coriolis effect, Anemometer"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12e84e78-73e9-496d-a5a8-ef42a6c7d056.mp4"
+    - custom:
+        title: "Humidity"
+        desc: "Humidity, Absolute humidity, Relative humidity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04485a8b-7810-4b9d-95e4-08d776fd5ebf.mp4"
+    - custom:
+        title: "Biome"
+        desc: "Differences between biome and habitat"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a6da5d31-5c4c-4a3d-b182-d66112e08d15.mp4"
+    - custom:
+        title: "Terrertrial biome"
+        desc: "Aquatic biome, Aquatic biome types"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6f95d563-19c4-4db4-be93-851933554f4b.mp4"
+    - custom:
+        title: "Aquatic biomes"
+        desc: "Aquatic biome, Aquatic biome types"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/04504940-a718-4349-9214-10ef1250877a.mp4"
+    - custom:
+        title: "Tundra Biome"
+        desc: "Terrestrial Biome, Major Biome In Terrestrial Biome(Tundra Biome)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36d27e09-2066-408a-87e3-7bca644efbaf.mp4"
+    - custom:
+        title: "Taiga Biome"
+        desc: "Taiga Biome"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/257e0457-3267-41ef-8b9f-009a7d207de4.mp4"
+    - custom:
+        title: "Grassland Biome"
+        desc: "Grassland Biome"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/800b7768-4a7f-441f-b060-6d59edecc41b.mp4"
+    - custom:
+        title: "Alpine biome"
+        desc: "Alpine biome"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a6429f7-c62e-4635-acbf-90e5f3e506a1.mp4"
+    - custom:
+        title: "Forest biomes"
+        desc: "Forest biomes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/25140696-b206-432b-9b5d-37f60f39b9e0.mp4"
+    - custom:
+        title: "Desert Biomes"
+        desc: "Desert biomes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/466cf22d-ed17-425c-965e-7dd1bb98f8ab.mp4"
+    - custom:
+        title: "Responses to Abiotic Factors"
+        desc: "Regulate"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/784c64f0-eb69-11ee-928e-39067dbca558.mp4"
+    - custom:
+        title: "Adaptations"
+        desc: "Structural adaptations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27aa0770-e374-11ee-ac55-6d4790f2187c.mp4"
+    - custom:
+        title: "Physiological adaptation"
+        desc: "Adaptations of aquatic animals"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/06bc7311-bd7c-455d-9621-d7cf720ba309.mp4"
+    - custom:
+        title: "Aquatic & terrestrial adaptations"
+        desc: "Adaptations of terrestrial animals"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3d2d8bc-eb41-4ce9-b658-7fab0a7df1cd.mp4"
+    - custom:
+        title: "Population"
+        desc: "Differences between r and K"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb26dd34-b43b-4d5c-abde-c6bd1dd83de2.mp4"
+    - custom:
+        title: "Population Attributes - Part 1"
+        desc: "Absolute density, Numerical density"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb588c9c-ec27-4fa6-9fc0-ab5e724065c2.mp4"
+    - custom:
+        title: "Population attributes - Part 2"
+        desc: "Population Dispersion"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2110970d-f2fd-495f-b609-4d1585d1c32c.mp4"
+    - custom:
+        title: "Growth Models/ Curves"
+        desc: "J shaped growth form:"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f4bda1a0-d6e4-11ee-9633-4d19eac4c5e8.mp4"
+    - custom:
+        title: "Population Regulation"
+        desc: "Independent Density Dependent Density"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2537865-b650-4f08-bd88-1a6e32c5ee02.mp4"
+    - custom:
+        title: "Population Interaction Part 1"
+        desc: "Neutral  - Explanation and Example"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7aeb256b-812e-469f-8367-1496c126db51.mp4"
+    - custom:
+        title: "Population Interaction Part 2"
+        desc: "Commensatism  - Explanation and Example"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccc91627-373a-4992-a744-2727e2989345.mp4"
+    - custom:
+        title: "Population Interaction part 3"
+        desc: "Parasitism  - Explanation and Example"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6f4bb19a-0db0-4ecd-ada9-b50ec4263b3c.mp4"
+    - youtube: jev15KqnaEQ
+    - youtube: sNncUyAM9yA
+    - youtube: 926BondkZZY
+    - youtube: 3bBi9cBYRAc
+  links:
+    - "[Wolf Sheep Predation (Predator-Prey Dynamics) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Wolf%20Sheep%20Predation.nlogo)"
+    - "[Logistic Population Growth Model - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[Population Dynamics Simulation - Biology Simulations](https://www.biologysimulations.com/population-dynamics)"
+    - "[Interspecific & Intraspecific Competition Simulation - Biology Simulations](https://www.biologysimulations.com/competition)"
+    - "[Logistic Population Growth Virtual Lab - Virtual Labs](https://pev-au.vlabs.ac.in/exp/logistic-population-growth/)"
+    - "[Predator-Prey Dynamics (Lotka-Volterra) - Virtual Labs](https://pevii-au.vlabs.ac.in/exp/lotka-volterra-simulation/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 44: Ecology and the Biosphere"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/44-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 45: Population and Community Ecology"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/45-introduction"
 ---
 
 # Chapter 11: Organisms and Populations

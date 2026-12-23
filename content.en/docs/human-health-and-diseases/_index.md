@@ -4,9 +4,96 @@ weight: 7
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 7 content from the Tamil Nadu Class 12 Zoology textbook."
+  - human-health-and-diseases
+summary: "Details common bacterial, viral, fungal, protozoan, and helminthic human diseases, personal and public hygiene, adolescent drug and alcohol abuse, mental health, and lifestyle disorders."
+references:
+  videos:
+    - custom:
+        title: "Common diseases in human beings- Part 1"
+        desc: "human health  introduction and importance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6532e65-fd26-4c58-ad5e-928f40c7460a.mp4"
+    - custom:
+        title: "Bacterial diseases - I"
+        desc: "Bacterial diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d30-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Bacterial diseases - II"
+        desc: "Bacterial diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d33-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Viral diseases - I"
+        desc: "Viral diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Viral diseases - II"
+        desc: "Viral diseases"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65742e-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Amoebiasis"
+        desc: "amoebiasis african sleeping sickness kala azar"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Malaria"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f5-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Life cycle of Plasmodium in human"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573f8-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Life cycle of Plasmodium mosquito"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b6573fb-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Symptoms of Malaria"
+        desc: "Life cycle of Plasmodium"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657416-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Prevention of malaria"
+        desc: "Prevention"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b65740a-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Adolescence- Drug And Alcohol Abuse"
+        desc: "drug abuse explanation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dffee650-06bb-11ef-82b9-11d5214de659.mp4"
+    - custom:
+        title: "Effects of drugs and alcohol"
+        desc: "Effects of drugs and alcohol"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14c40760-5949-11ee-9dae-1b397e13f725.mp4"
+    - youtube: LtnfXK19N7s
+    - youtube: i-a5TOnMyoc
+    - youtube: gPSdw2_syzQ
+    - youtube: 8FqlTslU22s
+  links:
+    - "[Virus Spread & Disease Transmission Simulation - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Virus.nlogo)"
+    - "[Infectious Diseases Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/infectious-diseases-diseases/infectious-diseases/)"
+    - "[Parasitoid-Host Dynamics Simulation - Virtual Labs](https://pev-au.vlabs.ac.in/exp/parasitoid-host-dynamics/)"
+    - "[Mouse Party (Neurobiology of Drug Addiction) - Learn.Genetics](https://learn.genetics.utah.edu/content/addiction/mouse/)"
+    - "[Conflict: Immunity (Pathogen Defense) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/conflictimmunityhtml5page.html)"
+  books:
+    - b1:
+        title: "Microbiology — Chapter 15: Microbial Mechanisms of Pathogenicity"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/15-introduction"
+    - b2:
+        title: "Microbiology — Chapter 16: Disease and Epidemiology"
+        authors:
+          - "Nina Parker"
+          - "Mark Schneegurt"
+          - "Anh-Hue Thi Tu"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/microbiology/pages/16-introduction"
+    - b3:
+        title: "Medical Microbiology"
+        authors:
+          - "Samuel Baron"
+        publisher: "University of Texas Medical Branch (NCBI Bookshelf)"
+        edition: "4th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK7627/"
 ---
 
 # Chapter 7: Human Health and Diseases

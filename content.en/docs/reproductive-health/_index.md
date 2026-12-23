@@ -5,9 +5,66 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 3 content from the Tamil Nadu Class 12 Zoology textbook."
+  - reproductive-health
+summary: "Examines reproductive health strategies, contraception and population control, statutory bans on amniocentesis, MTP, sexually transmitted infections, infertility, and assisted reproductive technologies (ART)."
+references:
+  videos:
+    - custom:
+        title: "Amniocentesis and its statutory ban"
+        desc: "Amniocentesis and its statutory ban"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ff34220-1279-11ee-add1-bf1e8ceecd13.mp4"
+    - custom:
+        title: "Population Explosion and Birth Control"
+        desc: "Oral contraceptives"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4bdf3c00-f8ba-11ed-873f-0b54570e8351.mp4"
+    - custom:
+        title: "Sexually Transmitted Diseases"
+        desc: "Bacterial, Viral, Fungal, Protozoan"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f6c21510-2bba-11ee-89b6-d33229418940.mp4"
+    - custom:
+        title: "Assisted Reproductive Technology Part-2"
+        desc: "In vitro fertilization (IVF) or Test tube baby"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/141ff650-e82f-11ee-a3c5-eb2a5c7e16f4.mp4"
+    - custom:
+        title: "Assisted Reproductive Technology Part-1"
+        desc: "In vitro fertilization (IVF) or Test tube baby"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c6935330-071b-11ef-af1b-07906627d720.mp4"
+    - custom:
+        title: "Ultrasound Scanning and Amniocentesis"
+        desc: "Ultrasound scanning"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a67af9e0-2bbb-11ee-b10d-5b0f0414ba3d.mp4"
+    - custom:
+        title: "Chorionic Villus Sampling (CVS) and Foetoscope"
+        desc: "Chorionic villus sampling (CVS)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a180c480-021a-11ee-b1d2-c7d70c8947a0.mp4"
+    - youtube: itXwmj9xW_Y
+    - youtube: MAY1v_sRTIk
+    - youtube: x357u5zfs1E
+    - youtube: 3W8KgXRJKak
+  links:
+    - "[Karyotyping Virtual Activity (Foetal Chromosomal Analysis) - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[Logistic Population Growth Model - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/System%20Dynamics/Logistic%20Growth.nlogo)"
+    - "[Virus Spread Simulation (STI Transmission) - NetLogo Web](https://www.netlogoweb.org/launch#https://www.netlogoweb.org/assets/modelslib/Sample%20Models/Biology/Virus.nlogo)"
+    - "[Sex Hormones in Pregnancy - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+  books:
+    - b1:
+        title: "Anatomy and Physiology 2e — Chapter 27: The Reproductive System"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 43: Animal Reproduction and Development"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/43-introduction"
 ---
 
 # Chapter 3: Reproductive Health

@@ -4,9 +4,137 @@ weight: 4
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 4 content from the Tamil Nadu Class 12 Zoology textbook."
+  - principles-of-inheritance-and-variation
+summary: "Covers multiple alleles and ABO/Rh blood group genetics, sex determination and sex-linked inheritance, karyotyping, pedigree analysis, Mendelian and chromosomal disorders, extra-chromosomal inheritance, and eugenics."
+references:
+  videos:
+    - custom:
+        title: "Multiple Alleles"
+        desc: "Genetics and Gene"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc8d9e05c27b4646904310a972c355d6.mp4"
+    - custom:
+        title: "ABO Blood Types"
+        desc: "Genetic basis of ABO Blood Group"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77ac82eea57a4aa1b4cb06ca5ef8f390.mp4"
+    - custom:
+        title: "RH factor"
+        desc: "Rh Factor"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/68f3feb9df7643999713d1509acdba1d.mp4"
+    - custom:
+        title: "Rh Factor - Fisher Race Hypothesis"
+        desc: "Genetic Basis of Rh Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d57-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Rh Factor -Wiener Hypothesis"
+        desc: "Genetic Basis of Rh Factors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d5a-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Erythroblastosis foetalis"
+        desc: "Erythroblastosis foetalis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4cca5f60-fffb-11ef-b2b9-4d248a2557cb.mp4"
+    - custom:
+        title: "Chromosomal basis of Sex Determination"
+        desc: "Sex determination"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8d7ffbf42854d58a20a647eae525228.mp4"
+    - custom:
+        title: "Y- Chromosome"
+        desc: "The y chromosome and male development"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3b4-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Sex Determination - Part 2"
+        desc: "Genic balance in drosophila"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d218e510-8a5a-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "Barr body"
+        desc: "Dosage compensation - Barr body"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c39c-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Colour Blindness 1"
+        desc: "Inheritance of x - linked genes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d45-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Sex Linked Inheritance Part 1"
+        desc: "Inheritance of x - linked genes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9ff7eb4e-9491-4c4e-a3ab-3307e5425f30.mp4"
+    - custom:
+        title: "Haemophilia"
+        desc: "Inheritance of x - linked genes - haemophilia"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d5d-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Colour Blindness 2"
+        desc: "Inheritance of x - linked genes - colour blindness - (i) marriage between colour blind man and normal visioned woman"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d48-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Sex Linked Inheritance Part 2"
+        desc: "Inheritance of x - linked genes - colour blindness - (i) marriage between colour blind man and normal visioned woman"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ad3af701-6e6e-4835-91a2-1a2bd5264138.mp4"
+    - custom:
+        title: "Colour Blindness 3"
+        desc: "Inheritance of x - linked genes - colour blindness - (ii) marriage between normal visioned man and colour blind woman"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d4b-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Karyotyping"
+        desc: "Karyotyping"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d69-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Pedigree Analysis Part - 1"
+        desc: "Pedigree analysis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d57933e2-b1b8-43e5-9a28-c19937955bbf.mp4"
+    - custom:
+        title: "Pedigree Analysis Part - 2"
+        desc: "Symbols commonly used in pedigree charts"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/09ac4837-6f77-41db-bfdf-c1cc2df11962.mp4"
+    - custom:
+        title: "Cytoplasmic Inheritance"
+        desc: "Cytoplasmic inheritance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/da53c3a8-1405-11f0-abbe-93d158bec7a9.mp4"
+    - custom:
+        title: "Extra chromosomal inheritance"
+        desc: "Cytoplasmic inheritance"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d8339fd5-875f-4a39-85dd-be544ec22666.mp4"
+    - custom:
+        title: "Eugenics, Euphenics and Euthenics"
+        desc: "Eugenics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8ae6c1a-95a4-4a26-a8dd-300cab0b1d46.mp4"
+    - youtube: s007ymxEXwY
+    - youtube: uBzz9s0_ixc
+    - youtube: FGFcjf_UyFs
+    - youtube: tnqO-mqfg8w
+  links:
+    - "[Blood Grouping Virtual Lab (ABO & Rh) - Virtual Labs](https://ivl1-au.vlabs.ac.in/exp/blood-grouping-experiment/)"
+    - "[Monster Genetics (Mendelian & Sex-Linked Inheritance) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/monstergeneticsHTML5page.html)"
+    - "[Snurfle Meiosis 2 (Crossing Over & Dihybrid Crosses) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosis2diversityhtml5page.html)"
+    - "[Nondisjunction Simulation (Chromosomal Disorders) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/nondisjunctionpage.html)"
+    - "[Karyotyping Virtual Activity - The Biology Project](https://biology.arizona.edu/human_bio/activities/karyotyping/karyotyping.html)"
+    - "[Heredity Simulation - Biology Simulations](https://www.biologysimulations.com/heredity)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 12: Mendel's Experiments and Heredity"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/12-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 13: Modern Understandings of Inheritance"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/13-introduction"
+    - b3:
+        title: "Molecular Biology of the Cell"
+        authors:
+          - "Bruce Alberts"
+          - "Alexander Johnson"
+          - "Julian Lewis"
+        publisher: "Garland Science (NCBI Bookshelf)"
+        edition: "4th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK21054/"
 ---
 
 # Chapter 4: Principles of Inheritance and Variation

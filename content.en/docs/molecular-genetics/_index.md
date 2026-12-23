@@ -4,9 +4,174 @@ weight: 5
 tags:
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 5 content from the Tamil Nadu Class 12 Zoology textbook."
+  - molecular-genetics
+summary: "Explores DNA as the genetic material, nucleic acid structure and packaging, DNA replication, transcription, the genetic code, translation, Lac operon gene regulation, the Human Genome Project, and DNA fingerprinting."
+references:
+  videos:
+    - custom:
+        title: "What is a gene?"
+        desc: "One gene one enzyme concept and one gene and one polypeptide concept"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b5494b00-dd47-11ee-8137-537bdbfc81f8.mp4"
+    - custom:
+        title: "In search of genetic material"
+        desc: "Insearch of genetic material-  Griffith's experiment"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db603803-1d5f-451f-a642-75338888ccfb.mp4"
+    - custom:
+        title: "Transformation Experiment of Avery et al 1944"
+        desc: "Insearch of genetic material-  Avery and Mcleod  experiment"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654ce2-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "The Hershey and Chase (Blender) Experiment"
+        desc: "Hershey and Chase experiment on T2 Bacteriophjage"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcd0-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Hershey and Chase experiment on T2 bacteriophage"
+        desc: "Hershey and Chase experiment on T2 Bacteriophjage"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d4b63f2e-ab0a-4189-a85f-66fcb895644b.mp4"
+    - custom:
+        title: "What is a DNA? How does it work?"
+        desc: "What is a nucleic acid? What are its types?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dd0cff90-d24f-11ee-85b4-6d4cbc7d0b53.mp4"
+    - custom:
+        title: "RNA world hypothesis"
+        desc: "RNA world and types"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ae26d450-767b-11ef-9028-7f77f448f1dc.%20RNA%20HYPOTHESIS_480"
+    - custom:
+        title: "What are the differences between DNA and RNA?"
+        desc: "DNA is better genetic material than RNA . Why?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b636ade0-06ec-11ef-96fc-7bd016224442.mp4"
+    - custom:
+        title: "Packaging of DNA helix in prokaryotes"
+        desc: "How does the DNA packaged into the nucleus?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/16249f00-0039-11f0-adfd-e34750911ab9.mp4"
+    - custom:
+        title: "Packaging of DNA Helix in Eukaryotes"
+        desc: "Nucleosomes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b608470-fcbc-11ee-81a2-c7599b3ebca7.mp4"
+    - custom:
+        title: "Formation of Nucleosome"
+        desc: "Nucleosomes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/32521220-53ff-11ef-a207-ed71543eb5e3.mp4"
+    - custom:
+        title: "Experimental Proof of DNA Replication"
+        desc: "Experimantal proof for the Dna replication"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c8129740-dd39-11ee-9a84-9b492ee5ef81.mp4"
+    - custom:
+        title: "Enzymes and Mechanism of DNA Replication"
+        desc: "Enzymes and DNA replication"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bf65bcd3-feeb-11ef-80fb-29a65bc2a44b.mp4"
+    - custom:
+        title: "Transcription in Prokaryotes"
+        desc: "Central dogma of molecular genetics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f2c26690-ee8d-11ee-90eb-b585974cd1ac.mp4"
+    - custom:
+        title: "Transcription Unit and Gene"
+        desc: "Transcription unit and the gene"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d12-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Mechanism of Transcription"
+        desc: "Transcription in prokaryotes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654cfa-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Transcription in Eukaryotes"
+        desc: "Transcription in eukaryotes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b479760-d72f-11ee-940d-57c06b5168d1.mp4"
+    - custom:
+        title: "Genetic code"
+        desc: "Discovery of genetic codes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7046140-e363-11ee-8990-3359d002a2b6.mp4"
+    - custom:
+        title: "The Clover Leaf Model of tRNA"
+        desc: "tRNA Structure"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b654d0f-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "t-RNA- the adapter molecule"
+        desc: "tRNA Structure"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b161724-0db4-4419-b332-8f9b33e68fc2.mp4"
+    - custom:
+        title: "Translation Part-1"
+        desc: "What is translation- An introduction to translation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40dbdf70-049e-11ef-b071-5fae930124d0.mp4"
+    - custom:
+        title: "Translation Part 2"
+        desc: "Mechanism of translation- 2. Intiation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/66135bf0-7340-11ee-9148-7dc78493d977.mp4"
+    - custom:
+        title: "Regulation of Gene Expression"
+        desc: "Structure of operon"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e3d53970-f1c4-11ee-bc7f-3b3957cdff41.mp4"
+    - custom:
+        title: "Lac Operon"
+        desc: "Structure of operon"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/40243640-11e6-11ef-8590-d901ce6444b7.mp4"
+    - custom:
+        title: "Human Genome Project – HGP"
+        desc: "Human Genome Project - HGP - Goal and methodologies"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7ae67480-2403-11ef-bdb4-896530a7bfd4.mp4"
+    - custom:
+        title: "Introduction to human genome"
+        desc: "Human Genome Project - HGP - Goal and methodologies"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/603aff60-eac9-11ef-9603-43aa55d615a8.mp4"
+    - custom:
+        title: "Human Genome Project Part - 2"
+        desc: "Salient featues of HGP"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9e47cb60-3e91-11ef-a0d9-61b6a90fbc3a.mp4"
+    - custom:
+        title: "DNA Fingerprinting Technique Part -1"
+        desc: "What is DNA fingerprinting? Why?"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cefdf060-f425-11ee-90fd-1b32ac413966.mp4"
+    - custom:
+        title: "DNA Fingerprinting Technique Part - 2"
+        desc: "Steps of DNA fingerprinting."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/61830b80-172d-11ef-bf1f-531f65203137.mp4"
+    - youtube: 8kK2zwjRV0M
+    - youtube: BTkodkRaSjQ
+    - youtube: vOE1SGBUAn0
+    - youtube: YuN7aMFnbRA
+  links:
+    - "[Gene Expression Essentials - PhET Interactive Simulations](https://phet.colorado.edu/en/simulations/gene-expression-essentials)"
+    - "[DNA to Protein Interactive Model - Concord Consortium](https://learn.concord.org/resources/130)"
+    - "[From DNA Mutations to Protein Synthesis - Concord Consortium](https://learn.concord.org/resources/1131)"
+    - "[DNA Replication Interactive - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/replicationinteractivepage.html)"
+    - "[Protein Synthesis Race - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/LifeChemgames/protsynthracehtml5page.html)"
+    - "[DNA Gel Electrophoresis (DNA Fingerprinting) - Virtual Labs](https://eb-iitkgp.vlabs.ac.in/exp/dna-gel-electrophoresis/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 14: DNA Structure and Function"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/14-introduction"
+    - b2:
+        title: "Biology 2e — Chapter 15: Genes and Proteins"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/15-introduction"
+    - b3:
+        title: "Biology 2e — Chapter 16: Gene Expression"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/16-introduction"
+    - b4:
+        title: "Molecular Biology of the Cell"
+        authors:
+          - "Bruce Alberts"
+          - "Alexander Johnson"
+          - "Julian Lewis"
+        publisher: "Garland Science (NCBI Bookshelf)"
+        edition: "4th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK21054/"
 ---
 
 # Chapter 5: Molecular Genetics

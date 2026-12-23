@@ -5,9 +5,89 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 2 content from the Tamil Nadu Class 12 Zoology textbook."
+  - human-reproduction
+summary: "Covers human male and female reproductive anatomy, spermatogenesis and oogenesis, the menstrual cycle and hygiene, fertilization, embryonic development, pregnancy, parturition, and lactation."
+references:
+  videos:
+    - custom:
+        title: "Male Reproductive System - Part 1"
+        desc: "Structure"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8193ca70-11ea-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "Male Reproductive System - Part 2"
+        desc: "Male Accessory Ducts"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/24d285f0-d550-11ed-996a-07a6392ff0d6.mp4"
+    - custom:
+        title: "Female Reproductive System - Part 1"
+        desc: "Ovary"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d27bfab0-fe2c-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Female Reproductive System - Part 2"
+        desc: "Female External Genitalia"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a0b95f80-fe2d-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Gametogenesis - Spermatogenesis"
+        desc: "Spermatogenesis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/014986d0-5947-11ee-83d0-d999edcdf607.mp4"
+    - custom:
+        title: "Oogenesis and Structure of Ovum"
+        desc: "oogenesis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3042e850-1257-11ee-9d0c-73f48b7f1d19.mp4"
+    - custom:
+        title: "Menstrual Cycle"
+        desc: "Menstrual phase, Follicular or proliferative phase, Ovulatory phase, Luteal or secretory phase"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/30675cb0-dec4-11ed-959e-67596098650c.mp4"
+    - custom:
+        title: "Menstrual Disorders"
+        desc: "Menstrual disorders, Menopause"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/761be370-11eb-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "Fertilisation and Implantation"
+        desc: "Fertilisation explanation, Capacitation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/560c3a20-11ec-11ee-943c-1d578c1cd9d9.mp4"
+    - custom:
+        title: "Maintenance of pregnancy and embryonic development"
+        desc: "Embryonic membranes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/13ab9ee0-eb32-11ed-a490-d9c8efd5fdec.mp4"
+    - custom:
+        title: "Parturition and Lactation"
+        desc: "Parturition"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6ea0c3f0-e6a7-11ed-ad60-49601203791f.mp4"
+    - youtube: 6k8jBdRIrTc
+    - youtube: Xh8yOLCuvgA
+    - youtube: 4RE53hG0v_c
+    - youtube: kwYkT6gBYWw
+  links:
+    - "[Sex Hormones and the Menstrual Cycle - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-the-menstrual-cycle/)"
+    - "[Sex Hormones in Pregnancy - ABPI Schools](https://www.abpischools.org.uk/topics/hormones-and-their-effects/sex-hormones-pregnancy/)"
+    - "[Endocrine Ed (Hormonal Regulation) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Physiologygames/endocrine_edhtml5page.html)"
+    - "[Snurfle Meiosis (Gametogenesis) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+  books:
+    - b1:
+        title: "Anatomy and Physiology 2e — Chapter 27: The Reproductive System"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-introduction"
+    - b2:
+        title: "Anatomy and Physiology 2e — Chapter 28: Development and Inheritance"
+        authors:
+          - "J. Gordon Betts"
+          - "Kelly A. Young"
+          - "James A. Wise"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-introduction"
+    - b3:
+        title: "Developmental Biology"
+        authors:
+          - "Scott F. Gilbert"
+        publisher: "Sinauer Associates (NCBI Bookshelf)"
+        edition: "6th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK9983/"
 ---
 
 # Chapter 2: Human Reproduction

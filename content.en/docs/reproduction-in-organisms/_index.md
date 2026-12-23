@@ -5,9 +5,64 @@ tags:
     - mid-term-1
     - quarterly
 categories:
-  - biology
-  - zoology
-summary: "Source-backed Chapter 1 content from the Tamil Nadu Class 12 Zoology textbook."
+  - reproduction-in-organisms
+summary: "Explores asexual reproduction (fission, budding, fragmentation, regeneration) and sexual reproduction, including syngamy, life-cycle phases, and natural and artificial parthenogenesis."
+references:
+  videos:
+    - custom:
+        title: "Asexual reproduction - Part 1"
+        desc: "methods of asexual reproduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/63c1cf30-fe2e-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Asexual reproduction - Part 2"
+        desc: "spore formation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27cfcae0-ff96-11ed-8075-3f107145212c.mp4"
+    - custom:
+        title: "Sexual reproduction - Part 1"
+        desc: "Autogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1f12d7c0-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Sexual reproduction"
+        desc: "Autogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657413-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "Sexual reproduction - Part 2"
+        desc: "Paedogamy"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8503a500-fe2f-11ed-b9cb-19cd6606d196.mp4"
+    - custom:
+        title: "Phases of life cycle"
+        desc: "seasonal breederscontinous breeders"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657407-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - custom:
+        title: "parthenogensis"
+        desc: "arhenotokythelotokyamphitoky"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2b657404-0a3c-11f0-b0e0-e5021b5adc02.mp4"
+    - youtube: GfQ52_SVf5s
+    - youtube: 2S9RlFtdqao
+    - youtube: J1GMsLL0kiA
+    - youtube: 6zEo0MmEevI
+  links:
+    - "[Mitosis Mover (Cell Division) - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/mitosismoverpage.html)"
+    - "[Snurfle Meiosis and Genetics - BioMan Biology](https://biomanbio.com/HTML5GamesandLabs/Genegames/snurflemeiosishtml5page.html)"
+    - "[Cell Cycle Simulation - Biology Simulations](https://www.biologysimulations.com/cell-cycle)"
+    - "[Cell Division Interactive - ABPI Schools](https://www.abpischools.org.uk/topics/cell-division/cell-division/)"
+  books:
+    - b1:
+        title: "Biology 2e — Chapter 43: Animal Reproduction and Development"
+        authors:
+          - "Mary Ann Clark"
+          - "Matthew Douglas"
+          - "Jung Choi"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/biology-2e/pages/43-introduction"
+    - b2:
+        title: "Developmental Biology"
+        authors:
+          - "Scott F. Gilbert"
+        publisher: "Sinauer Associates (NCBI Bookshelf)"
+        edition: "6th Edition"
+        url: "https://www.ncbi.nlm.nih.gov/books/NBK9983/"
 ---
 
 # Chapter 1: Reproduction in Organisms
